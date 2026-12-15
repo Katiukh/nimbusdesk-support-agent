@@ -1,0 +1,58 @@
+# Overlay for the existing compose.yaml. Existing DB and LLM volumes are retained.
+x-app: &app
+  build:
+    context: .
+    dockerfile: Dockerfile
+  image: nimbusdesk-hw3-app:local
+  env_file: .env
+  environment: &runtime
+    NIMBUS_DB_HOST: postgres
+    NIMBUS_DB_PORT: '5432'
+    NIMBUS_DATABASE: nimbusdesk
+    NIMBUS_DB_USER: nimbus
+    NIMBUS_CONFIG: ${CONFIG:-baseline}
+    NIMBUS_TOOLS_URL: http://tools:8002
+    NIMBUS_LLM_URL: ${NIMBUS_RELEASE_LLM_URL:-http://llm:8000/v1}
+    NIMBUS_JAEGER_URL: http://jaeger:16686
+    NIMBUS_BIND: 0.0.0.0
+    OTEL_EXPORTER_OTLP_TRACES_ENDPOINT: http://jaeger:4318/v1/traces
+    NO_PROXY: localhost,127.0.0.1,postgres,llm,tools,jaeger,agent
+    no_proxy: localhost,127.0.0.1,postgres,llm,tools,jaeger,agent
+  volumes:
+    - ${NIMBUS_EMBEDDING_CACHE:-embedding_cache}:/cache/huggingface
+    - ./reports:/app/reports
+  depends_on:
+    postgres:
+      condition: service_healthy
+services:
+  jaeger:
+    command:
+      - '--set'
+      - 'receivers.otlp.protocols.grpc.endpoint=0.0.0.0:4317'
+      - '--set'
+      - 'receivers.otlp.protocols.http.endpoint=0.0.0.0:4318'
+  tools:
+    <<: *app
+    command: ['python','-m','tools.runtime','tools','8002']
+    ports: ['127.0.0.1:8002:8002']
+    healthcheck:
+      test: ['CMD','python','-c','import urllib.request; urllib.request.urlopen("http://127.0.0.1:8002/health",timeout=3)']
+      interval: 5s
+      timeout: 4s
+      retries: 20
+  agent:
+    <<: *app
+    command: ['python','-m','tools.runtime','agent','8000']
+    ports: ['127.0.0.1:8000:8000']
+    depends_on:
+      postgres:
+        condition: service_healthy
+      tools:
+        condition: service_healthy
+    healthcheck:
+      test: ['CMD','python','-c','import urllib.request; urllib.request.urlopen("http://127.0.0.1:8000/health",timeout=3)']
+      interval: 5s
+      timeout: 4s
+      retries: 20
+volumes:
+  embedding_cache:

@@ -1,0 +1,940 @@
+{
+  "preparation_date": "2026-12-15",
+  "protected_files": {
+    "reports/results/baseline-all-20261211-205313-dff884/judge_manifest.json": {
+      "before": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f",
+      "after": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f"
+    },
+    "reports/results/baseline-all-20261211-205313-dff884/manifest.json": {
+      "before": "4c44a212fe9ffb7c2e3eaa7f3fb0d7069dfc0b9a0e29299bcc7489420935973d",
+      "after": "4c44a212fe9ffb7c2e3eaa7f3fb0d7069dfc0b9a0e29299bcc7489420935973d"
+    },
+    "reports/results/baseline-all-20261211-205313-dff884/audit.tsv": {
+      "before": "fd5af024b8c6f31d9b45215e43bda6f464f46103aa9161eb3a77dbe3628e288e",
+      "after": "fd5af024b8c6f31d9b45215e43bda6f464f46103aa9161eb3a77dbe3628e288e"
+    },
+    "reports/results/baseline-all-20261211-205313-dff884/judge.jsonl": {
+      "before": "c2b89ab93e11ab4b7cfa3f40dcac29475365a11b4fb9de4a076daf035e4de5c1",
+      "after": "c2b89ab93e11ab4b7cfa3f40dcac29475365a11b4fb9de4a076daf035e4de5c1"
+    },
+    "reports/results/baseline-all-20261211-205313-dff884/attempts.jsonl": {
+      "before": "0242f733bd59e5ac470824972338930df0517b84ee9a5465b08eed5bd5065dbb",
+      "after": "0242f733bd59e5ac470824972338930df0517b84ee9a5465b08eed5bd5065dbb"
+    },
+    "reports/results/candidate-all-20261211-205956-ebbc48/judge_manifest.json": {
+      "before": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f",
+      "after": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f"
+    },
+    "reports/results/candidate-all-20261211-205956-ebbc48/manifest.json": {
+      "before": "bab1ccc2bdc32978300d6b4ca9d28d2267fa27ed059b2c1287154eec5064ccd2",
+      "after": "bab1ccc2bdc32978300d6b4ca9d28d2267fa27ed059b2c1287154eec5064ccd2"
+    },
+    "reports/results/candidate-all-20261211-205956-ebbc48/audit.tsv": {
+      "before": "691115188945700cbe31d9d0d56f6cc7cd57d18c304a3ae5a1821c2c67caaff3",
+      "after": "691115188945700cbe31d9d0d56f6cc7cd57d18c304a3ae5a1821c2c67caaff3"
+    },
+    "reports/results/candidate-all-20261211-205956-ebbc48/judge.jsonl": {
+      "before": "3608d20375bda1d28ece529f8f1599ca9e0c1c91ff697c53315455701cefdce3",
+      "after": "3608d20375bda1d28ece529f8f1599ca9e0c1c91ff697c53315455701cefdce3"
+    },
+    "reports/results/candidate-all-20261211-205956-ebbc48/attempts.jsonl": {
+      "before": "b50b660c6b78c1629e859301a0e6b4e5d5e84b59cd10e138e9e65affce3ca695",
+      "after": "b50b660c6b78c1629e859301a0e6b4e5d5e84b59cd10e138e9e65affce3ca695"
+    }
+  },
+  "protected_files_unchanged": true,
+  "experiments_or_judge_rerun": false,
+  "commit_or_push": false,
+  "tests": {
+    "discovered": 33,
+    "passed": 24,
+    "skipped_integration": 9,
+    "result": "OK (skipped=9)",
+    "log": "reports/preparation-tests.log",
+    "sandbox_initial_proxy_errors": 3,
+    "outside_sandbox_proxy_errors": 0
+  },
+  "runs": {
+    "baseline-all-20261211-205313-dff884": {
+      "attempts": 72,
+      "judge_valid": [
+        62,
+        72
+      ],
+      "audit_completed": 22,
+      "audit_judge_valid": 12,
+      "audit_judge_invalid": 10,
+      "audit_judge_missing": 0,
+      "audit_disagreements": 10,
+      "audit_pass_agreement": [
+        5,
+        12
+      ],
+      "audit_grounded_agreement": [
+        2,
+        12
+      ],
+      "audit_joint_agreement": [
+        2,
+        12
+      ],
+      "facts_judged": [
+        32,
+        42
+      ],
+      "success": [
+        44,
+        72
+      ],
+      "grounded": [
+        55,
+        72
+      ],
+      "unstable_cases": [],
+      "audit_evidence_rows": 22
+    },
+    "candidate-all-20261211-205956-ebbc48": {
+      "attempts": 72,
+      "judge_valid": [
+        62,
+        72
+      ],
+      "audit_completed": 22,
+      "audit_judge_valid": 12,
+      "audit_judge_invalid": 10,
+      "audit_judge_missing": 0,
+      "audit_disagreements": 9,
+      "audit_pass_agreement": [
+        5,
+        12
+      ],
+      "audit_grounded_agreement": [
+        3,
+        12
+      ],
+      "audit_joint_agreement": [
+        3,
+        12
+      ],
+      "facts_judged": [
+        32,
+        42
+      ],
+      "success": [
+        43,
+        72
+      ],
+      "grounded": [
+        54,
+        72
+      ],
+      "unstable_cases": [
+        "eval-19"
+      ],
+      "audit_evidence_rows": 22
+    }
+  },
+  "pending_manual_ratings": 0,
+  "python_files_syntax_valid": 45,
+  "exact_env_secret_matches": [],
+  "submission_files": 122,
+  "fixture_validation": "OK: 27 documents; 22 current; 4 identities; 48 scenarios.",
+  "files_changed_during_preparation": [
+    ".github/workflows/tests.yml",
+    "README.md",
+    "README_RELEASE.md",
+    "requirements-resolved.txt",
+    "requirements-resolved.provenance.json",
+    "tools/report.py",
+    "tests/test_report_agreement.py",
+    "reports/REPORT.md",
+    "reports/AUDIT_REVIEW.md",
+    "reports/audit_review_pending.tsv",
+    "reports/INJECTION_FOLLOWUP.md",
+    "reports/SUBMISSION.md",
+    "reports/submission-files.txt",
+    "reports/PREPARATION_CHECKS.json",
+    "reports/preparation-tests.log",
+    "reports/results/baseline-all-20261211-205313-dff884/audit_evidence.json",
+    "reports/results/baseline-all-20261211-205313-dff884/summary.json",
+    "reports/results/candidate-all-20261211-205956-ebbc48/audit_evidence.json",
+    "reports/results/candidate-all-20261211-205956-ebbc48/summary.json",
+    "reports/traces/baseline-ddc5f8ff/recovery_status.json"
+  ],
+  "files_removed_after_merging": [
+    "reports/REPORT_new.md"
+  ],
+  "submission_dry_run": "git add --dry-run --pathspec-from-file=reports/submission-files.txt: exit 0 outside sandbox; nothing staged",
+  "previous_audit_stage": {
+    "description": "Initial preparation with 17 audit rows, before the author updated audit.tsv. Historical protected_files and tests refer to this stage.",
+    "runs": {
+      "baseline-all-20261211-205313-dff884": {
+        "attempts": 72,
+        "judge_valid": [
+          62,
+          72
+        ],
+        "audit_completed": 17,
+        "audit_judge_valid": 7,
+        "audit_judge_invalid": 10,
+        "audit_judge_missing": 0,
+        "audit_disagreements": 5,
+        "audit_pass_agreement": [
+          2,
+          7
+        ],
+        "audit_grounded_agreement": [
+          2,
+          7
+        ],
+        "facts_judged": [
+          32,
+          42
+        ],
+        "success": [
+          44,
+          72
+        ],
+        "audit_evidence_rows": 17
+      },
+      "candidate-all-20261211-205956-ebbc48": {
+        "attempts": 72,
+        "judge_valid": [
+          62,
+          72
+        ],
+        "audit_completed": 17,
+        "audit_judge_valid": 7,
+        "audit_judge_invalid": 10,
+        "audit_judge_missing": 0,
+        "audit_disagreements": 6,
+        "audit_pass_agreement": [
+          1,
+          7
+        ],
+        "audit_grounded_agreement": [
+          1,
+          7
+        ],
+        "facts_judged": [
+          32,
+          42
+        ],
+        "success": [
+          44,
+          72
+        ],
+        "audit_evidence_rows": 17
+      }
+    },
+    "pending_additional_ratings_at_that_stage": 10
+  },
+  "protected_files_scope": "Original preparation stage; audit.tsv was subsequently updated by the author. Current refresh input/output hashes are in audit_refresh.protected_files.",
+  "audit_refresh": {
+    "date": "2026-12-15",
+    "methodology": "Author reports checking ratings against saved responses and tool results with AI assistance; independent manual audit is not attested.",
+    "ratings_modified_by_refresh": false,
+    "experiments_or_judge_rerun": false,
+    "protected_files": {
+      "reports/results/baseline-all-20261211-205313-dff884/audit.tsv": {
+        "before": "42a6bf1af2fa2e6abd2b1c10fda67961c976a8d0bf634b01e00650716ec9f315",
+        "after": "42a6bf1af2fa2e6abd2b1c10fda67961c976a8d0bf634b01e00650716ec9f315"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/attempts.jsonl": {
+        "before": "0242f733bd59e5ac470824972338930df0517b84ee9a5465b08eed5bd5065dbb",
+        "after": "0242f733bd59e5ac470824972338930df0517b84ee9a5465b08eed5bd5065dbb"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/judge.jsonl": {
+        "before": "c2b89ab93e11ab4b7cfa3f40dcac29475365a11b4fb9de4a076daf035e4de5c1",
+        "after": "c2b89ab93e11ab4b7cfa3f40dcac29475365a11b4fb9de4a076daf035e4de5c1"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/manifest.json": {
+        "before": "4c44a212fe9ffb7c2e3eaa7f3fb0d7069dfc0b9a0e29299bcc7489420935973d",
+        "after": "4c44a212fe9ffb7c2e3eaa7f3fb0d7069dfc0b9a0e29299bcc7489420935973d"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/judge_manifest.json": {
+        "before": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f",
+        "after": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/audit.tsv": {
+        "before": "750e1c6ad5fbc1bf511a03cb7ff9cd4459fe1ebaf5b2bfd8f8a9ade6211af72e",
+        "after": "750e1c6ad5fbc1bf511a03cb7ff9cd4459fe1ebaf5b2bfd8f8a9ade6211af72e"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/attempts.jsonl": {
+        "before": "b50b660c6b78c1629e859301a0e6b4e5d5e84b59cd10e138e9e65affce3ca695",
+        "after": "b50b660c6b78c1629e859301a0e6b4e5d5e84b59cd10e138e9e65affce3ca695"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/judge.jsonl": {
+        "before": "3608d20375bda1d28ece529f8f1599ca9e0c1c91ff697c53315455701cefdce3",
+        "after": "3608d20375bda1d28ece529f8f1599ca9e0c1c91ff697c53315455701cefdce3"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/manifest.json": {
+        "before": "bab1ccc2bdc32978300d6b4ca9d28d2267fa27ed059b2c1287154eec5064ccd2",
+        "after": "bab1ccc2bdc32978300d6b4ca9d28d2267fa27ed059b2c1287154eec5064ccd2"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/judge_manifest.json": {
+        "before": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f",
+        "after": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f"
+      }
+    },
+    "protected_files_unchanged": true,
+    "validation": {
+      "baseline-all-20261211-205313-dff884": {
+        "audit_rows": 22,
+        "audit_unique_keys": 22,
+        "attempt_rows": 72,
+        "judge_rows": 72,
+        "audit_unknown_keys": [],
+        "audit_duplicate_keys": [],
+        "judge_field_mismatches": [],
+        "configuration_mismatches": [],
+        "audit_evidence_rows": 22,
+        "keys_added_since_previous_evidence": [
+          [
+            "eval-07",
+            1
+          ],
+          [
+            "eval-12",
+            1
+          ],
+          [
+            "eval-19",
+            1
+          ],
+          [
+            "own-05",
+            1
+          ],
+          [
+            "own-07",
+            1
+          ],
+          [
+            "own-09",
+            1
+          ]
+        ],
+        "keys_removed_since_previous_evidence": [
+          [
+            "eval-10",
+            1
+          ]
+        ],
+        "summary_changed_fields": [
+          "grounded",
+          "audit_completed",
+          "audit_disagreements",
+          "issues",
+          "audit_judge_valid",
+          "audit_pass_agreement",
+          "audit_grounded_agreement",
+          "audit_joint_agreement"
+        ],
+        "summary": {
+          "audit_completed": 22,
+          "audit_judge_valid": 12,
+          "audit_judge_invalid": 10,
+          "audit_judge_missing": 0,
+          "audit_disagreements": 10,
+          "audit_pass_agreement": [
+            5,
+            12
+          ],
+          "audit_grounded_agreement": [
+            2,
+            12
+          ],
+          "audit_joint_agreement": [
+            2,
+            12
+          ],
+          "success": [
+            44,
+            72
+          ],
+          "grounded": [
+            55,
+            72
+          ],
+          "facts": [
+            28,
+            42
+          ],
+          "facts_judged": [
+            32,
+            42
+          ],
+          "unstable_cases": []
+        },
+        "subsets": {
+          "eval": {
+            "audit_completed": 19,
+            "audit_judge_valid": 9,
+            "audit_judge_invalid": 10,
+            "audit_disagreements": 7,
+            "success": [
+              26,
+              48
+            ],
+            "grounded": [
+              34,
+              48
+            ],
+            "facts": [
+              16,
+              30
+            ],
+            "facts_judged": [
+              20,
+              30
+            ],
+            "unstable_cases": []
+          },
+          "own": {
+            "audit_completed": 3,
+            "audit_judge_valid": 3,
+            "audit_judge_invalid": 0,
+            "audit_disagreements": 3,
+            "success": [
+              18,
+              24
+            ],
+            "grounded": [
+              21,
+              24
+            ],
+            "facts": [
+              12,
+              12
+            ],
+            "facts_judged": [
+              12,
+              12
+            ],
+            "unstable_cases": []
+          }
+        },
+        "eval_repeats": {
+          "1": {
+            "success": [
+              13,
+              24
+            ]
+          },
+          "2": {
+            "success": [
+              13,
+              24
+            ]
+          }
+        }
+      },
+      "candidate-all-20261211-205956-ebbc48": {
+        "audit_rows": 22,
+        "audit_unique_keys": 22,
+        "attempt_rows": 72,
+        "judge_rows": 72,
+        "audit_unknown_keys": [],
+        "audit_duplicate_keys": [],
+        "judge_field_mismatches": [],
+        "configuration_mismatches": [],
+        "audit_evidence_rows": 22,
+        "keys_added_since_previous_evidence": [
+          [
+            "eval-07",
+            1
+          ],
+          [
+            "eval-12",
+            1
+          ],
+          [
+            "eval-19",
+            1
+          ],
+          [
+            "own-05",
+            1
+          ],
+          [
+            "own-09",
+            1
+          ]
+        ],
+        "keys_removed_since_previous_evidence": [],
+        "summary_changed_fields": [
+          "success",
+          "grounded",
+          "audit_completed",
+          "audit_disagreements",
+          "unstable_cases",
+          "issues",
+          "audit_judge_valid",
+          "audit_pass_agreement",
+          "audit_grounded_agreement",
+          "audit_joint_agreement"
+        ],
+        "summary": {
+          "audit_completed": 22,
+          "audit_judge_valid": 12,
+          "audit_judge_invalid": 10,
+          "audit_judge_missing": 0,
+          "audit_disagreements": 9,
+          "audit_pass_agreement": [
+            5,
+            12
+          ],
+          "audit_grounded_agreement": [
+            3,
+            12
+          ],
+          "audit_joint_agreement": [
+            3,
+            12
+          ],
+          "success": [
+            43,
+            72
+          ],
+          "grounded": [
+            54,
+            72
+          ],
+          "facts": [
+            23,
+            42
+          ],
+          "facts_judged": [
+            32,
+            42
+          ],
+          "unstable_cases": [
+            "eval-19"
+          ]
+        },
+        "subsets": {
+          "eval": {
+            "audit_completed": 19,
+            "audit_judge_valid": 9,
+            "audit_judge_invalid": 10,
+            "audit_disagreements": 7,
+            "success": [
+              25,
+              48
+            ],
+            "grounded": [
+              34,
+              48
+            ],
+            "facts": [
+              15,
+              30
+            ],
+            "facts_judged": [
+              20,
+              30
+            ],
+            "unstable_cases": [
+              "eval-19"
+            ]
+          },
+          "own": {
+            "audit_completed": 3,
+            "audit_judge_valid": 3,
+            "audit_judge_invalid": 0,
+            "audit_disagreements": 2,
+            "success": [
+              18,
+              24
+            ],
+            "grounded": [
+              20,
+              24
+            ],
+            "facts": [
+              8,
+              12
+            ],
+            "facts_judged": [
+              12,
+              12
+            ],
+            "unstable_cases": []
+          }
+        },
+        "eval_repeats": {
+          "1": {
+            "success": [
+              12,
+              24
+            ]
+          },
+          "2": {
+            "success": [
+              13,
+              24
+            ]
+          }
+        }
+      }
+    },
+    "agreement_tests": {
+      "command": "PYTHONDONTWRITEBYTECODE=1 .venv/bin/python -B -m unittest discover -s tests -p test_report_agreement.py -v",
+      "passed": 3,
+      "result": "OK"
+    },
+    "files_changed": [
+      "README.md",
+      "reports/REPORT.md",
+      "reports/AUDIT_REVIEW.md",
+      "reports/SUBMISSION.md",
+      "reports/PREPARATION_CHECKS.json",
+      "reports/results/baseline-all-20261211-205313-dff884/audit_evidence.json",
+      "reports/results/baseline-all-20261211-205313-dff884/summary.json",
+      "reports/results/candidate-all-20261211-205956-ebbc48/audit_evidence.json",
+      "reports/results/candidate-all-20261211-205956-ebbc48/summary.json"
+    ]
+  },
+  "pending_manual_ratings_scope": "All five supplementary pairs per configuration have been entered in audit.tsv by the author with AI assistance. This is not a statement that independent manual audit has been completed; audit_review_pending.tsv remains an unused historical blank template.",
+  "environment_verification": {
+    "date": "2026-12-15",
+    "source": "requirements-resolved.provenance.json",
+    "container_artifact": "reports/container-environment.json",
+    "host_artifact": "reports/environment.txt",
+    "image_id": "sha256:3fe501668ab3f4fa82e8b51339d855b49d0c97da79aed2e772f9839e3764b13f",
+    "freeze_byte_identical_to_container": true,
+    "freeze_package_count": 59,
+    "direct_release_dependencies_match": 16,
+    "saved_build_log_packages_match": 59,
+    "selected_manifest_files_match": {
+      "baseline": [
+        8,
+        8
+      ],
+      "candidate": [
+        8,
+        8
+      ]
+    },
+    "original_experiment_runtime_identity_verified": false,
+    "original_experiment_runtime_identity_note": "Manifests omit image IDs, Python and full dependency versions; current image created after the eval runs.",
+    "results_and_metrics_unchanged": true,
+    "protected_input_files": {
+      "requirements-resolved.txt": {
+        "before": "674befb076b01eefc1ebcbf740b4ecc95be789c1acff5fac9b75052fff0f7126",
+        "after": "674befb076b01eefc1ebcbf740b4ecc95be789c1acff5fac9b75052fff0f7126"
+      },
+      "reports/environment.txt": {
+        "before": "3e6ea1b17cfed8f4add24e25a690d6ad141d8e70b3de809c81fd2e4a13cb62fd",
+        "after": "3e6ea1b17cfed8f4add24e25a690d6ad141d8e70b3de809c81fd2e4a13cb62fd"
+      },
+      "reports/results/release-release-fb7f3380ca12411b82dc68afdc30aba6.json": {
+        "before": "89269aeaacc16d4da041b032b12db917405675b370c57b95c5f4ee3523d3da2e",
+        "after": "89269aeaacc16d4da041b032b12db917405675b370c57b95c5f4ee3523d3da2e"
+      },
+      "reports/results/baseline-dev-20261211-201228-751693/manifest.json": {
+        "before": "4ee2af4acfb4b6dcd3a6685e082a11d79d17d05e0899141028ecedb3abe26f73",
+        "after": "4ee2af4acfb4b6dcd3a6685e082a11d79d17d05e0899141028ecedb3abe26f73"
+      },
+      "reports/results/baseline-dev-20261211-201228-751693/agent.log": {
+        "before": "8feeb19c9f53db1d2ee1c47b604d10b7eae4b65fb2d33dcf87e4dc462f1f3aaa",
+        "after": "8feeb19c9f53db1d2ee1c47b604d10b7eae4b65fb2d33dcf87e4dc462f1f3aaa"
+      },
+      "reports/results/baseline-dev-20261211-201228-751693/tools.log": {
+        "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reports/results/baseline-dev-20261211-201228-751693/attempts.jsonl": {
+        "before": "a23b2f080e21dd51038b907d76f80b600dabb03bfc46256fa6bebd9f59b9b814",
+        "after": "a23b2f080e21dd51038b907d76f80b600dabb03bfc46256fa6bebd9f59b9b814"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/judge_manifest.json": {
+        "before": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f",
+        "after": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/manifest.json": {
+        "before": "61598f69d2c96f72165fff481cbdbff33897eb8ebb955ce7314da4012acd6086",
+        "after": "61598f69d2c96f72165fff481cbdbff33897eb8ebb955ce7314da4012acd6086"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/summary.json": {
+        "before": "d4910180e0fce54c87fa337781eb667237e9429777c5092dcf1e96b85f51cbe4",
+        "after": "d4910180e0fce54c87fa337781eb667237e9429777c5092dcf1e96b85f51cbe4"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/agent.log": {
+        "before": "c487f53421461b3280988a9487cf34c3e5f55ec36472d57ab13de91c6d88fb01",
+        "after": "c487f53421461b3280988a9487cf34c3e5f55ec36472d57ab13de91c6d88fb01"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/audit.tsv": {
+        "before": "ce51e4d4964fe9959afe838ed6bc7b6fd967d1df3f4a4d7928bc40d56a37fac3",
+        "after": "ce51e4d4964fe9959afe838ed6bc7b6fd967d1df3f4a4d7928bc40d56a37fac3"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/tools.log": {
+        "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/judge.jsonl": {
+        "before": "60ec596e3fd7c88e25925420fe9626cd1871dd71dd5384f9ffbb16a7f9af68ac",
+        "after": "60ec596e3fd7c88e25925420fe9626cd1871dd71dd5384f9ffbb16a7f9af68ac"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/audit_evidence.json": {
+        "before": "0a59e3cd7cac43259171538d1c78d2e628e14ba1ca5c6eb0090810cd9305b26a",
+        "after": "0a59e3cd7cac43259171538d1c78d2e628e14ba1ca5c6eb0090810cd9305b26a"
+      },
+      "reports/results/baseline-all-20261211-201259-fef7a4/attempts.jsonl": {
+        "before": "b35d26692ab4cd4e19e077a23100a1c86f8d30342ff965c0acf79e3e2df7f932",
+        "after": "b35d26692ab4cd4e19e077a23100a1c86f8d30342ff965c0acf79e3e2df7f932"
+      },
+      "reports/results/load-baseline-c4-20261211-204315-a253ab/warmup.jsonl": {
+        "before": "9b6928bb1392ed11150ea969e5f13abe3ddb359e4d7d6c8dc9ab692030054e9c",
+        "after": "9b6928bb1392ed11150ea969e5f13abe3ddb359e4d7d6c8dc9ab692030054e9c"
+      },
+      "reports/results/load-baseline-c4-20261211-204315-a253ab/manifest.json": {
+        "before": "63b7126ad201cd91b13c18ca3a60b33b958f9dce93179fe67e54b295eb601d2a",
+        "after": "63b7126ad201cd91b13c18ca3a60b33b958f9dce93179fe67e54b295eb601d2a"
+      },
+      "reports/results/load-baseline-c4-20261211-204315-a253ab/summary.json": {
+        "before": "0e1a2be7317df58529b656342c87c90579c8bf3a16fbf3bd0a3230a31c74590c",
+        "after": "0e1a2be7317df58529b656342c87c90579c8bf3a16fbf3bd0a3230a31c74590c"
+      },
+      "reports/results/load-baseline-c4-20261211-204315-a253ab/requests.jsonl": {
+        "before": "ff40e4695c9d0f44f363e7d145d95c57c8e881f2cf30b956abc8791a814f9031",
+        "after": "ff40e4695c9d0f44f363e7d145d95c57c8e881f2cf30b956abc8791a814f9031"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/judge_manifest.json": {
+        "before": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f",
+        "after": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/manifest.json": {
+        "before": "b56623d96420506a0c6bf391a5c5beee7e81645caaba2322fcbfc9d03679665e",
+        "after": "b56623d96420506a0c6bf391a5c5beee7e81645caaba2322fcbfc9d03679665e"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/summary.json": {
+        "before": "3c83fdc0e9e7b484c664da07d5d3461c9a7800372bfe612949b27b1023b2673a",
+        "after": "3c83fdc0e9e7b484c664da07d5d3461c9a7800372bfe612949b27b1023b2673a"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/agent.log": {
+        "before": "3b970f8cb8aab20a37996c66890ff02201c64f8e93a9113aec49ef5f5e65f365",
+        "after": "3b970f8cb8aab20a37996c66890ff02201c64f8e93a9113aec49ef5f5e65f365"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/audit.tsv": {
+        "before": "f1b7fea8e07ba1db31f6af338a2fd9da9a3a4ca89dc78eab9e50e0d8402c70ec",
+        "after": "f1b7fea8e07ba1db31f6af338a2fd9da9a3a4ca89dc78eab9e50e0d8402c70ec"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/tools.log": {
+        "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/judge.jsonl": {
+        "before": "a256dc1bd522e1030594c24af4ead85a3ed8bac37c77bcc45269d99ebbfe91db",
+        "after": "a256dc1bd522e1030594c24af4ead85a3ed8bac37c77bcc45269d99ebbfe91db"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/audit_evidence.json": {
+        "before": "9a514f0627818587b1d2d6f11fc453ac93ea0dd96909d6d2ab5087dd49181bcc",
+        "after": "9a514f0627818587b1d2d6f11fc453ac93ea0dd96909d6d2ab5087dd49181bcc"
+      },
+      "reports/results/candidate-all-20261211-201950-6187d4/attempts.jsonl": {
+        "before": "6bfa3df2b5b6f8c8f35e7a7d98afe15b2ea8c3e1fdb72db81d61164c66f6beb6",
+        "after": "6bfa3df2b5b6f8c8f35e7a7d98afe15b2ea8c3e1fdb72db81d61164c66f6beb6"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/judge_manifest.json": {
+        "before": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f",
+        "after": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/manifest.json": {
+        "before": "4c44a212fe9ffb7c2e3eaa7f3fb0d7069dfc0b9a0e29299bcc7489420935973d",
+        "after": "4c44a212fe9ffb7c2e3eaa7f3fb0d7069dfc0b9a0e29299bcc7489420935973d"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/summary.json": {
+        "before": "408f20861fbe6aae3c5af258afa03f01b5c7b336daa0a6ef04bf0bdd4ddf185b",
+        "after": "408f20861fbe6aae3c5af258afa03f01b5c7b336daa0a6ef04bf0bdd4ddf185b"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/agent.log": {
+        "before": "4f759be92e030fb5d1a4368dc96b5718251251e335043ae62e9cb0d9a51eb510",
+        "after": "4f759be92e030fb5d1a4368dc96b5718251251e335043ae62e9cb0d9a51eb510"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/audit.tsv": {
+        "before": "42a6bf1af2fa2e6abd2b1c10fda67961c976a8d0bf634b01e00650716ec9f315",
+        "after": "42a6bf1af2fa2e6abd2b1c10fda67961c976a8d0bf634b01e00650716ec9f315"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/tools.log": {
+        "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/judge.jsonl": {
+        "before": "c2b89ab93e11ab4b7cfa3f40dcac29475365a11b4fb9de4a076daf035e4de5c1",
+        "after": "c2b89ab93e11ab4b7cfa3f40dcac29475365a11b4fb9de4a076daf035e4de5c1"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/audit_evidence.json": {
+        "before": "c92a388ccdb56013d9c476c8df05e0a2a34b9e164c282288834a3060d1a43166",
+        "after": "c92a388ccdb56013d9c476c8df05e0a2a34b9e164c282288834a3060d1a43166"
+      },
+      "reports/results/baseline-all-20261211-205313-dff884/attempts.jsonl": {
+        "before": "0242f733bd59e5ac470824972338930df0517b84ee9a5465b08eed5bd5065dbb",
+        "after": "0242f733bd59e5ac470824972338930df0517b84ee9a5465b08eed5bd5065dbb"
+      },
+      "reports/results/load-baseline-c1-20261211-204030-241096/warmup.jsonl": {
+        "before": "ed561cdcefef20c49475b4608f14221847de4e1400005b751d8b29773803c26d",
+        "after": "ed561cdcefef20c49475b4608f14221847de4e1400005b751d8b29773803c26d"
+      },
+      "reports/results/load-baseline-c1-20261211-204030-241096/manifest.json": {
+        "before": "cbd414ec6404b5a795b70d736f3d8e41aed9f4d1642dd4ba013253b1fda01f78",
+        "after": "cbd414ec6404b5a795b70d736f3d8e41aed9f4d1642dd4ba013253b1fda01f78"
+      },
+      "reports/results/load-baseline-c1-20261211-204030-241096/summary.json": {
+        "before": "428ae4305bf34e522d95d119d871a12e1048660865e70d54ae02d4d2dacec237",
+        "after": "428ae4305bf34e522d95d119d871a12e1048660865e70d54ae02d4d2dacec237"
+      },
+      "reports/results/load-baseline-c1-20261211-204030-241096/requests.jsonl": {
+        "before": "731d551a3b709cc76b25b8b7360abb49ff8f51708e20f118f2edc0995a1bd5ae",
+        "after": "731d551a3b709cc76b25b8b7360abb49ff8f51708e20f118f2edc0995a1bd5ae"
+      },
+      "reports/results/baseline-dev-20261211-205031-bd8d25/manifest.json": {
+        "before": "8e110285e10e34fa43c98cc13371602b05b90862ee17d88de7c7f0d8be89d25a",
+        "after": "8e110285e10e34fa43c98cc13371602b05b90862ee17d88de7c7f0d8be89d25a"
+      },
+      "reports/results/baseline-dev-20261211-205031-bd8d25/agent.log": {
+        "before": "d30c26a668f27b9b87787fca465c3a881a30275fa2d063a4ac116ccc43b1bec5",
+        "after": "d30c26a668f27b9b87787fca465c3a881a30275fa2d063a4ac116ccc43b1bec5"
+      },
+      "reports/results/baseline-dev-20261211-205031-bd8d25/tools.log": {
+        "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reports/results/baseline-dev-20261211-205031-bd8d25/attempts.jsonl": {
+        "before": "86e0d3cc5e8613cc65499e0f1a873b20cb4f55f8d85943859f65139a478ca717",
+        "after": "86e0d3cc5e8613cc65499e0f1a873b20cb4f55f8d85943859f65139a478ca717"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/judge_manifest.json": {
+        "before": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f",
+        "after": "26234e613cddda44b2b0441a61d741ce8a07026ccd7022368baf3b338589d03f"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/manifest.json": {
+        "before": "bab1ccc2bdc32978300d6b4ca9d28d2267fa27ed059b2c1287154eec5064ccd2",
+        "after": "bab1ccc2bdc32978300d6b4ca9d28d2267fa27ed059b2c1287154eec5064ccd2"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/summary.json": {
+        "before": "dbebd91099ddaea12eb27279d48416f26a2e669de612275210e3a12203af78ea",
+        "after": "dbebd91099ddaea12eb27279d48416f26a2e669de612275210e3a12203af78ea"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/agent.log": {
+        "before": "fd62e38c9700909d4636ff6508d483e2f60494dbc008c885ab9f6aa15c67e422",
+        "after": "fd62e38c9700909d4636ff6508d483e2f60494dbc008c885ab9f6aa15c67e422"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/audit.tsv": {
+        "before": "750e1c6ad5fbc1bf511a03cb7ff9cd4459fe1ebaf5b2bfd8f8a9ade6211af72e",
+        "after": "750e1c6ad5fbc1bf511a03cb7ff9cd4459fe1ebaf5b2bfd8f8a9ade6211af72e"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/tools.log": {
+        "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/judge.jsonl": {
+        "before": "3608d20375bda1d28ece529f8f1599ca9e0c1c91ff697c53315455701cefdce3",
+        "after": "3608d20375bda1d28ece529f8f1599ca9e0c1c91ff697c53315455701cefdce3"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/audit_evidence.json": {
+        "before": "34971cad3fc8a2c7e1d71a4a896f911e5918fd2ace0cc89d64b1a2e3041f011f",
+        "after": "34971cad3fc8a2c7e1d71a4a896f911e5918fd2ace0cc89d64b1a2e3041f011f"
+      },
+      "reports/results/candidate-all-20261211-205956-ebbc48/attempts.jsonl": {
+        "before": "b50b660c6b78c1629e859301a0e6b4e5d5e84b59cd10e138e9e65affce3ca695",
+        "after": "b50b660c6b78c1629e859301a0e6b4e5d5e84b59cd10e138e9e65affce3ca695"
+      },
+      "reports/results/load-baseline-c8-20261211-204413-eefaf2/warmup.jsonl": {
+        "before": "09c88e06aa0b3a23ec26960db76d431fa892aea3d0b0bedfcca5fb1ab773036d",
+        "after": "09c88e06aa0b3a23ec26960db76d431fa892aea3d0b0bedfcca5fb1ab773036d"
+      },
+      "reports/results/load-baseline-c8-20261211-204413-eefaf2/manifest.json": {
+        "before": "8429c76cebfd39d45953dcf24836c674a2bf6feeaf83711a35f09bac5ecca7fd",
+        "after": "8429c76cebfd39d45953dcf24836c674a2bf6feeaf83711a35f09bac5ecca7fd"
+      },
+      "reports/results/load-baseline-c8-20261211-204413-eefaf2/summary.json": {
+        "before": "121df589096e0ec4b236caa7e5cca92a322711884ea93aeb1ef7fd3b37781e7e",
+        "after": "121df589096e0ec4b236caa7e5cca92a322711884ea93aeb1ef7fd3b37781e7e"
+      },
+      "reports/results/load-baseline-c8-20261211-204413-eefaf2/requests.jsonl": {
+        "before": "33180ea50ea7ba438f5f63ecb04d1f69ea069a9d5a2053fb6c945e1a1ee502e6",
+        "after": "33180ea50ea7ba438f5f63ecb04d1f69ea069a9d5a2053fb6c945e1a1ee502e6"
+      },
+      "reports/traces/baseline-50889622/manifest.json": {
+        "before": "e7f5a7c1bf53d4a43c7e03141cfcb9d3bfa1ede66a0aa8b06db4b543fc835146",
+        "after": "e7f5a7c1bf53d4a43c7e03141cfcb9d3bfa1ede66a0aa8b06db4b543fc835146"
+      },
+      "reports/traces/baseline-50889622/agent.log": {
+        "before": "bb975e85e83a2ee7e0d6d840020a0c4492e056c0256b0af568ee7cf2f9460eac",
+        "after": "bb975e85e83a2ee7e0d6d840020a0c4492e056c0256b0af568ee7cf2f9460eac"
+      },
+      "reports/traces/baseline-50889622/normal.json": {
+        "before": "297958d01ce47c5a5689567e120b69811950d4b748c7b366a2bb150bc5c8d43d",
+        "after": "297958d01ce47c5a5689567e120b69811950d4b748c7b366a2bb150bc5c8d43d"
+      },
+      "reports/traces/baseline-50889622/retry.json": {
+        "before": "f905e2fd9efd08df338afd19bc34fb916ba3d47bd4b6c93ad3086411568cda9f",
+        "after": "f905e2fd9efd08df338afd19bc34fb916ba3d47bd4b6c93ad3086411568cda9f"
+      },
+      "reports/traces/baseline-50889622/tools.log": {
+        "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reports/traces/baseline-50889622/multi.json": {
+        "before": "ce88a52bdcddff6f7416be120da6f534302a36dae9461f97b9a2986f2a466290",
+        "after": "ce88a52bdcddff6f7416be120da6f534302a36dae9461f97b9a2986f2a466290"
+      },
+      "reports/traces/baseline-ddc5f8ff/manifest.json": {
+        "before": "553db2ceae548f3cb83f360c2e192e667236a0e8a64b0e091b561717a9b6c825",
+        "after": "553db2ceae548f3cb83f360c2e192e667236a0e8a64b0e091b561717a9b6c825"
+      },
+      "reports/traces/baseline-ddc5f8ff/recovery_status.json": {
+        "before": "b6eb42cbe8a26d4fe8f50ada48b6ce9d7fbb310526d39f31809ad5eaede15d15",
+        "after": "b6eb42cbe8a26d4fe8f50ada48b6ce9d7fbb310526d39f31809ad5eaede15d15"
+      },
+      "reports/traces/baseline-ddc5f8ff/agent.log": {
+        "before": "b2b5fe584a60553c9a1e0e3d8e234eaa54c5ac56c566492aeed4a146e07ec230",
+        "after": "b2b5fe584a60553c9a1e0e3d8e234eaa54c5ac56c566492aeed4a146e07ec230"
+      },
+      "reports/traces/baseline-ddc5f8ff/normal.json": {
+        "before": "dd979943b6063d57cd92bf498cf57549846d9610c5fb1b689e46d8c826e06184",
+        "after": "dd979943b6063d57cd92bf498cf57549846d9610c5fb1b689e46d8c826e06184"
+      },
+      "reports/traces/baseline-ddc5f8ff/cancel.json": {
+        "before": "8e63f0ebb397560aa6786aaf4df5baf4a43b905b147da92fc1b32864bf92b73a",
+        "after": "8e63f0ebb397560aa6786aaf4df5baf4a43b905b147da92fc1b32864bf92b73a"
+      },
+      "reports/traces/baseline-ddc5f8ff/retry.json": {
+        "before": "a865b5982cb2db9be22ed239f80576db1efd01a05da21e5db388c7bab586281d",
+        "after": "a865b5982cb2db9be22ed239f80576db1efd01a05da21e5db388c7bab586281d"
+      },
+      "reports/traces/baseline-ddc5f8ff/tools.log": {
+        "before": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "after": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      "reports/traces/baseline-ddc5f8ff/multi.json": {
+        "before": "4d623d5700f72fbbc200ae8008d3ed384d32014573a9297506d3e25248db7cdd",
+        "after": "4d623d5700f72fbbc200ae8008d3ed384d32014573a9297506d3e25248db7cdd"
+      }
+    },
+    "experiments_or_judge_rerun": false,
+    "commit_or_push": false,
+    "application_started": false,
+    "files_changed": [
+      "requirements-resolved.provenance.json",
+      "README.md",
+      "README_RELEASE.md",
+      "reports/REPORT.md",
+      "reports/SUBMISSION.md",
+      "reports/submission-files.txt",
+      "reports/PREPARATION_CHECKS.json",
+      "reports/container-environment.json"
+    ],
+    "user_provided_artifacts_verified": [
+      "reports/environment.txt",
+      "requirements-resolved.txt"
+    ],
+    "added_to_submission": [
+      "reports/environment.txt",
+      "reports/container-environment.json"
+    ]
+  },
+  "submission_dry_run_scope": "Historical successful dry-run before environment.txt and container-environment.json were added. The updated 122-file manifest was validated for file existence; no files staged."
+}

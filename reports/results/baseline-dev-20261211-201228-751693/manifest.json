@@ -1,0 +1,63 @@
+{
+  "config": {
+    "llm": {
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "temperature": 0.0,
+      "max_context_tokens": 8192
+    },
+    "embedding": {
+      "model": "BAAI/bge-m3",
+      "device": "cpu",
+      "dimension": 1024
+    },
+    "retrieval": {
+      "top_k": 3,
+      "rrf_k": 60,
+      "method": "dense"
+    },
+    "memory": {
+      "top_k": 3
+    },
+    "history": {
+      "max_messages": 10
+    },
+    "limits": {
+      "max_llm_calls": 6,
+      "max_tool_calls": 8,
+      "max_repeated_tool_calls": 2,
+      "max_output_tokens": 2048,
+      "max_input_tokens": 7000,
+      "max_concurrency": 8,
+      "request_timeout_seconds": 120,
+      "llm_timeout_seconds": 30,
+      "tool_timeout_seconds": 5,
+      "max_retries": 2
+    },
+    "generation": {
+      "self_review": true,
+      "max_draft_tokens": 512,
+      "max_review_tokens": 768
+    },
+    "version": "baseline-v1"
+  },
+  "config_name": "baseline",
+  "suite": "dev",
+  "repeats": 1,
+  "case_ids": [
+    "dev-01"
+  ],
+  "seed": 42,
+  "commit": "bc7cb1af0922c35d6da45e389a0636fc8edb159053c933e06f5449040495b0a2",
+  "sha256": {
+    "configs/common.yaml": "ee8683958b365b0e233d8bf0b1b59d905b521d81e9fce42f1922549754da664f",
+    "configs/baseline.yaml": "5c2cb1fb2c69ea079a8e3d8b49e633842767a7c57b45e95a5abc15d192cc9001",
+    "app/prompts.py": "99be0664412eaaf13deaf41a5b19f7742f8b4fa3cfd32930568e4b81fe111547",
+    "app/tools.py": "b1db7333455dfd408e4cc64fdccc02f2db585266ef4d9cc0a7d852633ee64065",
+    "app/retrieval.py": "acfc2e68072f060a08664883f61704b29004a2dc82b51480b6d0b0e9e2acbeef",
+    "app/agent.py": "8830c6c23b828133e3833324e1cbb14ecc6bcaa6e9f618da8466fc287799a174",
+    "db/schema.sql": "9167b81b8913055c56c78291298873b95e21c64d74c843f00d69429ef7475166",
+    "data/knowledge.jsonl": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+  },
+  "time_utc": "2026-12-11T11:12:28Z",
+  "llm_url_kind": "local"
+}

@@ -1,0 +1,310 @@
+{
+  "data": [
+    {
+      "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+      "spans": [
+        {
+          "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+          "spanID": "a61360d99a1a23ca",
+          "operationName": "history.load",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+              "spanID": "6874e108ebbf0dac"
+            }
+          ],
+          "startTime": 1797043297623979,
+          "duration": 669,
+          "tags": [
+            {
+              "key": "error",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "key": "error.type",
+              "type": "string",
+              "value": "CancelledError"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "otel.status_code",
+              "type": "string",
+              "value": "ERROR"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "status",
+              "type": "string",
+              "value": "cancelled"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+          "spanID": "6874e108ebbf0dac",
+          "operationName": "chat.request",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+              "spanID": "9d933f45b189fb4f"
+            }
+          ],
+          "startTime": 1797043297613006,
+          "duration": 15542,
+          "tags": [
+            {
+              "key": "config.version",
+              "type": "string",
+              "value": "baseline-v1"
+            },
+            {
+              "key": "error",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "key": "error.type",
+              "type": "string",
+              "value": "CancelledError"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "otel.status_code",
+              "type": "string",
+              "value": "ERROR"
+            },
+            {
+              "key": "request.id",
+              "type": "string",
+              "value": "b68f99ff-81a9-4b0e-8c9f-e558656e126c"
+            },
+            {
+              "key": "request.status",
+              "type": "string",
+              "value": "cancelled"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "status",
+              "type": "string",
+              "value": "cancelled"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+          "spanID": "416a8352bf3536e8",
+          "operationName": "fastapi.dependencies",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+              "spanID": "9d933f45b189fb4f"
+            }
+          ],
+          "startTime": 1797043297602850,
+          "duration": 9872,
+          "tags": [
+            {
+              "key": "code.function.name",
+              "type": "string",
+              "value": "app.main.chat_stream"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "fastapi"
+            },
+            {
+              "key": "otel.scope.version",
+              "type": "string",
+              "value": "0.167.0"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+          "spanID": "abd237146e480468",
+          "operationName": "fastapi.endpoint",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+              "spanID": "9d933f45b189fb4f"
+            }
+          ],
+          "startTime": 1797043297612777,
+          "duration": 18,
+          "tags": [
+            {
+              "key": "code.function.name",
+              "type": "string",
+              "value": "app.main.chat_stream"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "fastapi"
+            },
+            {
+              "key": "otel.scope.version",
+              "type": "string",
+              "value": "0.167.0"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        },
+        {
+          "traceID": "8f585f6f4bb10a17cd83c6443f706943",
+          "spanID": "9d933f45b189fb4f",
+          "operationName": "POST /chat/stream",
+          "references": [],
+          "startTime": 1797043297602343,
+          "duration": 26336,
+          "tags": [
+            {
+              "key": "error",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "key": "error.type",
+              "type": "string",
+              "value": "ConnectionError"
+            },
+            {
+              "key": "http.request.method",
+              "type": "string",
+              "value": "POST"
+            },
+            {
+              "key": "http.response.status_code",
+              "type": "int64",
+              "value": 200
+            },
+            {
+              "key": "http.route",
+              "type": "string",
+              "value": "/chat/stream"
+            },
+            {
+              "key": "network.protocol.version",
+              "type": "string",
+              "value": "1.1"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "fastapi"
+            },
+            {
+              "key": "otel.scope.version",
+              "type": "string",
+              "value": "0.167.0"
+            },
+            {
+              "key": "otel.status_code",
+              "type": "string",
+              "value": "ERROR"
+            },
+            {
+              "key": "server.address",
+              "type": "string",
+              "value": "127.0.0.1"
+            },
+            {
+              "key": "server.port",
+              "type": "int64",
+              "value": 47675
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "server"
+            },
+            {
+              "key": "url.path",
+              "type": "string",
+              "value": "/chat/stream"
+            },
+            {
+              "key": "url.scheme",
+              "type": "string",
+              "value": "http"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": null
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbusdesk-agent",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.42.1"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

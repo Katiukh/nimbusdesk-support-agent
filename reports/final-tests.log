@@ -1,0 +1,471 @@
+python3 -m tools.make_env
+Existing .env retained.
+docker compose -f compose.yaml -f compose.release.yaml --profile local build agent tools
+ Image nimbusdesk-hw3-app:local Building 
+ Image nimbusdesk-hw3-app:local Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.01kB done
+#1 DONE 0.0s
+
+#2 [tools internal] load build definition from Dockerfile
+#2 transferring dockerfile:
+#2 transferring dockerfile: 429B done
+#2 DONE 0.0s
+
+#3 [tools internal] load metadata for docker.io/library/python:3.12.11-slim
+#3 ...
+
+#4 [auth] library/python:pull token for registry-1.docker.io
+#4 DONE 0.0s
+
+#3 [tools internal] load metadata for docker.io/library/python:3.12.11-slim
+#3 DONE 14.3s
+
+#5 [agent internal] load .dockerignore
+#5 transferring context: 170B done
+#5 DONE 0.0s
+
+#6 [agent internal] load build context
+#6 transferring context: 341.87kB done
+#6 DONE 0.0s
+
+#7 [agent 1/5] FROM docker.io/library/python:3.12.11-slim@sha256:47ae396f09c1303b8653019811a8498470603d7ffefc29cb07c88f1f8cb3d19f
+#7 resolve docker.io/library/python:3.12.11-slim@sha256:47ae396f09c1303b8653019811a8498470603d7ffefc29cb07c88f1f8cb3d19f 0.0s done
+#7 sha256:9a7c3b4d36fcfabc97648dc4dac85621c13b28259240b776ecca901127578796 0B / 249B 0.2s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 0B / 12.11MB 0.2s
+#7 sha256:3c43e65991bd080f60cac1c513796828316f1f90951eaad19edb90cc21292184 0B / 1.29MB 0.2s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 0B / 29.78MB 0.2s
+#7 sha256:9a7c3b4d36fcfabc97648dc4dac85621c13b28259240b776ecca901127578796 249B / 249B 0.6s done
+#7 sha256:9a7c3b4d36fcfabc97648dc4dac85621c13b28259240b776ecca901127578796 249B / 249B 0.6s done
+#7 sha256:3c43e65991bd080f60cac1c513796828316f1f90951eaad19edb90cc21292184 1.29MB / 1.29MB 4.7s done
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 0B / 12.11MB 5.3s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 0B / 29.78MB 5.3s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 1.05MB / 12.11MB 7.2s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 1.05MB / 29.78MB 10.4s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 1.05MB / 12.11MB 12.3s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 2.10MB / 12.11MB 13.5s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 2.10MB / 29.78MB 15.5s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 2.10MB / 12.11MB 18.6s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 3.15MB / 12.11MB 19.4s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 4.19MB / 29.78MB 20.3s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 3.15MB / 12.11MB 24.5s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 4.19MB / 12.11MB 25.4s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 5.24MB / 29.78MB 25.4s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 4.19MB / 12.11MB 30.5s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 6.29MB / 29.78MB 30.5s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 5.24MB / 12.11MB 32.9s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 6.29MB / 29.78MB 35.6s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 5.24MB / 12.11MB 38.0s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 6.29MB / 12.11MB 40.8s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 7.34MB / 29.78MB 40.7s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 6.29MB / 12.11MB 45.9s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 8.39MB / 29.78MB 45.8s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 7.34MB / 12.11MB 48.6s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 9.44MB / 29.78MB 50.9s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 7.34MB / 12.11MB 53.7s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 9.44MB / 29.78MB 56.0s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 8.39MB / 12.11MB 56.9s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 10.49MB / 29.78MB 61.1s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 8.39MB / 12.11MB 62.0s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 9.44MB / 12.11MB 65.4s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 10.49MB / 29.78MB 66.2s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 9.44MB / 12.11MB 70.5s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 11.53MB / 29.78MB 71.3s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 10.49MB / 12.11MB 74.6s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 11.53MB / 29.78MB 76.4s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 10.49MB / 12.11MB 79.7s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 12.58MB / 29.78MB 81.5s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 11.53MB / 12.11MB 84.8s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 12.58MB / 29.78MB 86.6s
+#7 sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 12.11MB / 12.11MB 89.2s done
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 12.58MB / 29.78MB 91.7s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 13.63MB / 29.78MB 96.8s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 13.63MB / 29.78MB 101.9s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 14.68MB / 29.78MB 107.0s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 14.68MB / 29.78MB 112.1s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 14.68MB / 29.78MB 117.2s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 15.73MB / 29.78MB 122.3s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 15.73MB / 29.78MB 127.4s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 15.73MB / 29.78MB 132.5s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 15.73MB / 29.78MB 137.6s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 16.78MB / 29.78MB 142.7s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 16.78MB / 29.78MB 147.8s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 16.78MB / 29.78MB 152.9s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 17.83MB / 29.78MB 158.0s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 17.83MB / 29.78MB 163.1s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 18.87MB / 29.78MB 168.2s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 18.87MB / 29.78MB 173.3s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 19.92MB / 29.78MB 178.4s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 19.92MB / 29.78MB 183.5s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 19.92MB / 29.78MB 188.6s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 20.97MB / 29.78MB 193.7s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 20.97MB / 29.78MB 198.8s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 22.02MB / 29.78MB 203.9s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 22.02MB / 29.78MB 209.0s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 22.02MB / 29.78MB 214.1s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 23.07MB / 29.78MB 219.2s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 24.12MB / 29.78MB 224.3s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 24.12MB / 29.78MB 229.4s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 25.17MB / 29.78MB 234.5s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 27.26MB / 29.78MB 239.4s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 29.36MB / 29.78MB 243.9s
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 29.78MB / 29.78MB 244.6s done
+#7 sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 29.78MB / 29.78MB 244.6s done
+#7 extracting sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf
+#7 extracting sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 0.4s done
+#7 extracting sha256:8c7716127147648c1751940b9709b6325f2256290d3201662eca2701cadb2cdf 0.4s done
+#7 extracting sha256:3c43e65991bd080f60cac1c513796828316f1f90951eaad19edb90cc21292184 0.0s done
+#7 extracting sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919
+#7 extracting sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 0.2s done
+#7 extracting sha256:9a7c3b4d36fcfabc97648dc4dac85621c13b28259240b776ecca901127578796
+#7 extracting sha256:c8cc3e95286cdfcdfe1215ca0626fb6d9043077962c7d4e5bcbab8b96231f919 0.2s done
+#7 extracting sha256:9a7c3b4d36fcfabc97648dc4dac85621c13b28259240b776ecca901127578796 0.0s done
+#7 DONE 245.3s
+
+#8 [agent 2/5] WORKDIR /app
+#8 DONE 0.2s
+
+#9 [agent 3/5] COPY requirements-release.txt ./
+#9 DONE 0.1s
+
+#10 [agent 4/5] RUN pip install --no-cache-dir --index-url https://download.pytorch.org/whl/cpu torch==2.7.1  && pip install --no-cache-dir -r requirements-release.txt
+#10 0.862 Looking in indexes: https://download.pytorch.org/whl/cpu
+#10 7.937 Collecting torch==2.7.1
+#10 14.83   Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.7.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (27 kB)
+#10 15.56 Collecting filelock (from torch==2.7.1)
+#10 20.34   Downloading filelock-4.2.4-py3-none-any.whl.metadata (2.0 kB)
+#10 20.80 Collecting typing-extensions>=4.10.0 (from torch==2.7.1)
+#10 20.97   Downloading typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+#10 21.17 Collecting setuptools (from torch==2.7.1)
+#10 21.39   Downloading https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl.metadata (6.6 kB)
+#10 21.70 Collecting sympy>=1.13.3 (from torch==2.7.1)
+#10 21.90   Downloading sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+#10 22.44 Collecting networkx (from torch==2.7.1)
+#10 22.72   Downloading networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+#10 22.93 Collecting jinja2 (from torch==2.7.1)
+#10 23.14   Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+#10 23.62 Collecting fsspec (from torch==2.7.1)
+#10 23.79   Downloading fsspec-2026.9.0-py3-none-any.whl.metadata (10 kB)
+#10 24.20 Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.7.1)
+#10 24.37   Downloading mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+#10 25.11 Collecting MarkupSafe>=2.0 (from jinja2->torch==2.7.1)
+#10 25.32   Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+#10 25.67 Downloading https://download-r2.pytorch.org/whl/cpu/torch-2.7.1%2Bcpu-cp312-cp312-manylinux_2_28_x86_64.whl (175.8 MB)
+#10 219.7    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 175.8/175.8 MB 2.6 MB/s eta 0:00:00
+#10 219.9 Downloading sympy-1.14.0-py3-none-any.whl (6.3 MB)
+#10 225.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 6.3/6.3 MB 1.2 MB/s eta 0:00:00
+#10 225.7 Downloading typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+#10 226.0 Downloading filelock-4.2.4-py3-none-any.whl (162 kB)
+#10 226.4 Downloading fsspec-2026.9.0-py3-none-any.whl (221 kB)
+#10 227.1 Downloading https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+#10 227.5 Downloading networkx-3.7-py3-none-any.whl (2.1 MB)
+#10 229.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.1/2.1 MB 1.2 MB/s eta 0:00:00
+#10 229.7 Downloading https://download.pytorch.org/whl/setuptools-78.1.0-py3-none-any.whl (1.3 MB)
+#10 233.0    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.3/1.3 MB 387.0 kB/s eta 0:00:00
+#10 233.3 Downloading https://download.pytorch.org/whl/markupsafe-3.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+#10 233.4 Downloading mpmath-1.3.0-py3-none-any.whl (536 kB)
+#10 233.9    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 536.2/536.2 kB 1.2 MB/s eta 0:00:00
+#10 234.1 Installing collected packages: mpmath, typing-extensions, sympy, setuptools, networkx, MarkupSafe, fsspec, filelock, jinja2, torch
+#10 243.7 Successfully installed MarkupSafe-3.0.3 filelock-4.2.4 fsspec-2026.9.0 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 setuptools-78.1.0 sympy-1.14.0 torch-2.7.1+cpu typing-extensions-4.16.0
+#10 243.7 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 256.8 Collecting fastapi==0.115.12 (from -r requirements-release.txt (line 2))
+#10 261.8   Downloading fastapi-0.115.12-py3-none-any.whl.metadata (27 kB)
+#10 262.8 Collecting uvicorn==0.34.3 (from -r requirements-release.txt (line 3))
+#10 262.9   Downloading uvicorn-0.34.3-py3-none-any.whl.metadata (6.5 kB)
+#10 263.2 Collecting httpx==0.28.1 (from -r requirements-release.txt (line 4))
+#10 263.4   Downloading httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+#10 265.6 Collecting pydantic==2.11.7 (from -r requirements-release.txt (line 5))
+#10 265.8   Downloading pydantic-2.11.7-py3-none-any.whl.metadata (67 kB)
+#10 266.3 Collecting psycopg==3.3.10 (from psycopg[binary]==3.3.10->-r requirements-release.txt (line 6))
+#10 266.7   Downloading psycopg-3.3.10-py3-none-any.whl.metadata (4.3 kB)
+#10 267.0 Collecting pgvector==0.4.1 (from -r requirements-release.txt (line 7))
+#10 267.2   Downloading pgvector-0.4.1-py3-none-any.whl.metadata (18 kB)
+#10 267.9 Collecting python-dotenv==1.2.4 (from -r requirements-release.txt (line 8))
+#10 268.1   Downloading python_dotenv-1.2.4-py3-none-any.whl.metadata (29 kB)
+#10 269.1 Collecting PyYAML==6.0.2 (from -r requirements-release.txt (line 9))
+#10 269.8   Downloading PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (2.1 kB)
+#10 270.5 Collecting rank-bm25==0.2.2 (from -r requirements-release.txt (line 10))
+#10 270.7   Downloading rank_bm25-0.2.2-py3-none-any.whl.metadata (3.2 kB)
+#10 275.6 Collecting numpy==2.2.6 (from -r requirements-release.txt (line 11))
+#10 275.7   Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (62 kB)
+#10 276.2 Collecting sentence-transformers==4.1.0 (from -r requirements-release.txt (line 12))
+#10 276.5   Downloading sentence_transformers-4.1.0-py3-none-any.whl.metadata (13 kB)
+#10 277.3 Collecting transformers==4.52.4 (from -r requirements-release.txt (line 13))
+#10 277.6   Downloading transformers-4.52.4-py3-none-any.whl.metadata (38 kB)
+#10 278.7 Collecting opentelemetry-api==1.42.1 (from -r requirements-release.txt (line 14))
+#10 279.0   Downloading opentelemetry_api-1.42.1-py3-none-any.whl.metadata (1.4 kB)
+#10 279.6 Collecting opentelemetry-sdk==1.42.1 (from -r requirements-release.txt (line 15))
+#10 280.3   Downloading opentelemetry_sdk-1.42.1-py3-none-any.whl.metadata (1.7 kB)
+#10 281.0 Collecting opentelemetry-exporter-otlp-proto-http==1.42.1 (from -r requirements-release.txt (line 16))
+#10 281.2   Downloading opentelemetry_exporter_otlp_proto_http-1.42.1-py3-none-any.whl.metadata (2.4 kB)
+#10 281.7 Collecting prometheus-client==0.25.0 (from -r requirements-release.txt (line 17))
+#10 281.9   Downloading prometheus_client-0.25.0-py3-none-any.whl.metadata (2.1 kB)
+#10 282.5 Collecting starlette<0.47.0,>=0.40.0 (from fastapi==0.115.12->-r requirements-release.txt (line 2))
+#10 282.7   Downloading starlette-0.46.2-py3-none-any.whl.metadata (6.2 kB)
+#10 282.7 Requirement already satisfied: typing-extensions>=4.8.0 in /usr/local/lib/python3.12/site-packages (from fastapi==0.115.12->-r requirements-release.txt (line 2)) (4.16.0)
+#10 283.1 Collecting click>=7.0 (from uvicorn==0.34.3->-r requirements-release.txt (line 3))
+#10 283.3   Downloading click-8.5.1-py3-none-any.whl.metadata (2.6 kB)
+#10 283.5 Collecting h11>=0.8 (from uvicorn==0.34.3->-r requirements-release.txt (line 3))
+#10 283.7   Downloading h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+#10 284.3 Collecting anyio (from httpx==0.28.1->-r requirements-release.txt (line 4))
+#10 284.5   Downloading anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+#10 285.3 Collecting certifi (from httpx==0.28.1->-r requirements-release.txt (line 4))
+#10 285.8   Downloading certifi-2026.11.20-py3-none-any.whl.metadata (2.5 kB)
+#10 286.3 Collecting httpcore==1.* (from httpx==0.28.1->-r requirements-release.txt (line 4))
+#10 286.5   Downloading httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+#10 288.6 Collecting idna (from httpx==0.28.1->-r requirements-release.txt (line 4))
+#10 289.0   Downloading idna-3.22-py3-none-any.whl.metadata (7.2 kB)
+#10 289.3 Collecting annotated-types>=0.6.0 (from pydantic==2.11.7->-r requirements-release.txt (line 5))
+#10 289.8   Downloading annotated_types-0.8.0-py3-none-any.whl.metadata (15 kB)
+#10 300.9 Collecting pydantic-core==2.33.2 (from pydantic==2.11.7->-r requirements-release.txt (line 5))
+#10 301.8   Downloading pydantic_core-2.33.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.8 kB)
+#10 302.0 Collecting typing-inspection>=0.4.0 (from pydantic==2.11.7->-r requirements-release.txt (line 5))
+#10 302.2   Downloading typing_inspection-0.4.5-py3-none-any.whl.metadata (2.6 kB)
+#10 302.9 Collecting tqdm (from sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 303.1   Downloading tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+#10 305.2 Requirement already satisfied: torch>=1.11.0 in /usr/local/lib/python3.12/site-packages (from sentence-transformers==4.1.0->-r requirements-release.txt (line 12)) (2.7.1+cpu)
+#10 306.7 Collecting scikit-learn (from sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 306.9   Downloading scikit_learn-1.10.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.3 kB)
+#10 309.9 Collecting scipy (from sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 310.2   Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+#10 312.3 Collecting huggingface-hub>=0.20.0 (from sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 312.6   Downloading huggingface_hub-2.7.0-py3-none-any.whl.metadata (16 kB)
+#10 316.0 Collecting Pillow (from sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 316.3   Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+#10 316.4 Requirement already satisfied: filelock in /usr/local/lib/python3.12/site-packages (from transformers==4.52.4->-r requirements-release.txt (line 13)) (4.2.4)
+#10 316.4 Collecting huggingface-hub>=0.20.0 (from sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 316.8   Downloading huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+#10 317.1 Collecting packaging>=20.0 (from transformers==4.52.4->-r requirements-release.txt (line 13))
+#10 317.3   Downloading packaging-26.4-py3-none-any.whl.metadata (3.5 kB)
+#10 324.5 Collecting regex!=2019.12.17 (from transformers==4.52.4->-r requirements-release.txt (line 13))
+#10 324.8   Downloading regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (42 kB)
+#10 326.0 Collecting requests (from transformers==4.52.4->-r requirements-release.txt (line 13))
+#10 326.2   Downloading requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+#10 329.1 Collecting tokenizers<0.22,>=0.21 (from transformers==4.52.4->-r requirements-release.txt (line 13))
+#10 329.5   Downloading tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (6.7 kB)
+#10 331.4 Collecting safetensors>=0.4.3 (from transformers==4.52.4->-r requirements-release.txt (line 13))
+#10 331.8   Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+#10 332.1 Collecting opentelemetry-semantic-conventions==0.63b1 (from opentelemetry-sdk==1.42.1->-r requirements-release.txt (line 15))
+#10 332.3   Downloading opentelemetry_semantic_conventions-0.63b1-py3-none-any.whl.metadata (2.4 kB)
+#10 332.7 Collecting googleapis-common-protos~=1.52 (from opentelemetry-exporter-otlp-proto-http==1.42.1->-r requirements-release.txt (line 16))
+#10 333.0   Downloading googleapis_common_protos-1.76.0-py3-none-any.whl.metadata (8.5 kB)
+#10 333.5 Collecting opentelemetry-exporter-otlp-proto-common==1.42.1 (from opentelemetry-exporter-otlp-proto-http==1.42.1->-r requirements-release.txt (line 16))
+#10 333.8   Downloading opentelemetry_exporter_otlp_proto_common-1.42.1-py3-none-any.whl.metadata (1.8 kB)
+#10 334.7 Collecting opentelemetry-proto==1.42.1 (from opentelemetry-exporter-otlp-proto-http==1.42.1->-r requirements-release.txt (line 16))
+#10 335.1   Downloading opentelemetry_proto-1.42.1-py3-none-any.whl.metadata (2.3 kB)
+#10 340.9 Collecting psycopg-binary==3.3.10 (from psycopg[binary]==3.3.10->-r requirements-release.txt (line 6))
+#10 341.1   Downloading psycopg_binary-3.3.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.7 kB)
+#10 347.2 Collecting protobuf<7.0,>=5.0 (from opentelemetry-proto==1.42.1->opentelemetry-exporter-otlp-proto-http==1.42.1->-r requirements-release.txt (line 16))
+#10 347.4   Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+#10 347.4 Requirement already satisfied: fsspec>=2023.5.0 in /usr/local/lib/python3.12/site-packages (from huggingface-hub>=0.20.0->sentence-transformers==4.1.0->-r requirements-release.txt (line 12)) (2026.9.0)
+#10 350.2 Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub>=0.20.0->sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 350.6   Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+#10 358.7 Collecting charset_normalizer<4,>=2 (from requests->transformers==4.52.4->-r requirements-release.txt (line 13))
+#10 359.3   Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (43 kB)
+#10 361.9 Collecting urllib3<3,>=1.26 (from requests->transformers==4.52.4->-r requirements-release.txt (line 13))
+#10 362.7   Downloading urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+#10 362.8 Requirement already satisfied: setuptools in /usr/local/lib/python3.12/site-packages (from torch>=1.11.0->sentence-transformers==4.1.0->-r requirements-release.txt (line 12)) (78.1.0)
+#10 362.8 Requirement already satisfied: sympy>=1.13.3 in /usr/local/lib/python3.12/site-packages (from torch>=1.11.0->sentence-transformers==4.1.0->-r requirements-release.txt (line 12)) (1.14.0)
+#10 362.8 Requirement already satisfied: networkx in /usr/local/lib/python3.12/site-packages (from torch>=1.11.0->sentence-transformers==4.1.0->-r requirements-release.txt (line 12)) (3.7)
+#10 362.8 Requirement already satisfied: jinja2 in /usr/local/lib/python3.12/site-packages (from torch>=1.11.0->sentence-transformers==4.1.0->-r requirements-release.txt (line 12)) (3.1.6)
+#10 363.7 Collecting joblib>=1.4.0 (from scikit-learn->sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 364.3   Downloading joblib-1.6.0-py3-none-any.whl.metadata (6.5 kB)
+#10 365.8 Collecting narwhals>=2.0.1 (from scikit-learn->sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 366.0   Downloading narwhals-2.31.0-py3-none-any.whl.metadata (15 kB)
+#10 367.0 Collecting threadpoolctl>=3.5.0 (from scikit-learn->sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 367.7   Downloading threadpoolctl-3.8.0-py3-none-any.whl.metadata (29 kB)
+#10 369.8 Collecting cloudpickle>=3.0 (from joblib>=1.4.0->scikit-learn->sentence-transformers==4.1.0->-r requirements-release.txt (line 12))
+#10 370.6   Downloading cloudpickle-3.1.3-py3-none-any.whl.metadata (7.1 kB)
+#10 371.7 Requirement already satisfied: mpmath<1.4,>=1.1.0 in /usr/local/lib/python3.12/site-packages (from sympy>=1.13.3->torch>=1.11.0->sentence-transformers==4.1.0->-r requirements-release.txt (line 12)) (1.3.0)
+#10 371.7 Requirement already satisfied: MarkupSafe>=2.0 in /usr/local/lib/python3.12/site-packages (from jinja2->torch>=1.11.0->sentence-transformers==4.1.0->-r requirements-release.txt (line 12)) (3.0.3)
+#10 371.9 Downloading fastapi-0.115.12-py3-none-any.whl (95 kB)
+#10 377.2 Downloading uvicorn-0.34.3-py3-none-any.whl (62 kB)
+#10 379.3 Downloading httpx-0.28.1-py3-none-any.whl (73 kB)
+#10 381.2 Downloading pydantic-2.11.7-py3-none-any.whl (444 kB)
+#10 387.3 Downloading psycopg-3.3.10-py3-none-any.whl (228 kB)
+#10 389.0 Downloading pgvector-0.4.1-py3-none-any.whl (27 kB)
+#10 389.4 Downloading python_dotenv-1.2.4-py3-none-any.whl (23 kB)
+#10 390.8 Downloading PyYAML-6.0.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (767 kB)
+#10 396.4    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 767.5/767.5 kB 138.7 kB/s eta 0:00:00
+#10 396.7 Downloading rank_bm25-0.2.2-py3-none-any.whl (8.6 kB)
+#10 397.4 Downloading numpy-2.2.6-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (16.5 MB)
+#10 488.2    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 16.5/16.5 MB 353.5 kB/s eta 0:00:00
+#10 488.4 Downloading sentence_transformers-4.1.0-py3-none-any.whl (345 kB)
+#10 489.0 Downloading transformers-4.52.4-py3-none-any.whl (10.5 MB)
+#10 496.2    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.5/10.5 MB 1.5 MB/s eta 0:00:00
+#10 496.4 Downloading opentelemetry_api-1.42.1-py3-none-any.whl (61 kB)
+#10 496.6 Downloading opentelemetry_sdk-1.42.1-py3-none-any.whl (170 kB)
+#10 496.9 Downloading opentelemetry_exporter_otlp_proto_http-1.42.1-py3-none-any.whl (21 kB)
+#10 497.1 Downloading prometheus_client-0.25.0-py3-none-any.whl (64 kB)
+#10 497.3 Downloading httpcore-1.0.9-py3-none-any.whl (78 kB)
+#10 497.6 Downloading opentelemetry_exporter_otlp_proto_common-1.42.1-py3-none-any.whl (17 kB)
+#10 497.8 Downloading opentelemetry_proto-1.42.1-py3-none-any.whl (71 kB)
+#10 498.2 Downloading opentelemetry_semantic_conventions-0.63b1-py3-none-any.whl (203 kB)
+#10 499.1 Downloading psycopg_binary-3.3.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (3.9 MB)
+#10 513.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.9/3.9 MB 270.3 kB/s eta 0:00:00
+#10 513.8 Downloading pydantic_core-2.33.2-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (2.0 MB)
+#10 520.5    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.0/2.0 MB 323.9 kB/s eta 0:00:00
+#10 520.7 Downloading annotated_types-0.8.0-py3-none-any.whl (13 kB)
+#10 520.9 Downloading click-8.5.1-py3-none-any.whl (126 kB)
+#10 523.0 Downloading googleapis_common_protos-1.76.0-py3-none-any.whl (307 kB)
+#10 524.4 Downloading h11-0.16.0-py3-none-any.whl (37 kB)
+#10 525.2 Downloading huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+#10 527.1    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 566.4/566.4 kB 268.9 kB/s eta 0:00:00
+#10 527.3 Downloading packaging-26.4-py3-none-any.whl (140 kB)
+#10 528.1 Downloading regex-2026.12.10-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (824 kB)
+#10 530.8    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 824.5/824.5 kB 320.6 kB/s eta 0:00:00
+#10 531.0 Downloading requests-2.34.2-py3-none-any.whl (73 kB)
+#10 531.5 Downloading certifi-2026.11.20-py3-none-any.whl (127 kB)
+#10 532.1 Downloading idna-3.22-py3-none-any.whl (70 kB)
+#10 532.8 Downloading safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+#10 534.4 Downloading starlette-0.46.2-py3-none-any.whl (72 kB)
+#10 534.9 Downloading anyio-4.16.0-py3-none-any.whl (134 kB)
+#10 535.4 Downloading tokenizers-0.21.4-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.1 MB)
+#10 544.9    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 3.1/3.1 MB 328.2 kB/s eta 0:00:00
+#10 545.1 Downloading tqdm-4.70.1-py3-none-any.whl (80 kB)
+#10 546.1 Downloading typing_inspection-0.4.5-py3-none-any.whl (14 kB)
+#10 546.6 Downloading pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+#10 566.9    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 7.1/7.1 MB 354.7 kB/s eta 0:00:00
+#10 567.1 Downloading scikit_learn-1.10.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (9.6 MB)
+#10 587.3    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 9.6/9.6 MB 474.0 kB/s eta 0:00:00
+#10 587.7 Downloading scipy-1.18.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.3 MB)
+#10 659.6    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 35.3/35.3 MB 689.8 kB/s eta 0:00:00
+#10 659.8 Downloading charset_normalizer-3.5.3-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (257 kB)
+#10 660.3 Downloading hf_xet-1.8.2-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.4 MB)
+#10 663.3    ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 4.4/4.4 MB 1.5 MB/s eta 0:00:00
+#10 663.5 Downloading joblib-1.6.0-py3-none-any.whl (306 kB)
+#10 663.9 Downloading narwhals-2.31.0-py3-none-any.whl (510 kB)
+#10 664.7 Downloading protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+#10 665.3 Downloading threadpoolctl-3.8.0-py3-none-any.whl (32 kB)
+#10 665.6 Downloading urllib3-2.8.0-py3-none-any.whl (135 kB)
+#10 666.1 Downloading cloudpickle-3.1.3-py3-none-any.whl (22 kB)
+#10 666.3 Installing collected packages: urllib3, typing-inspection, tqdm, threadpoolctl, safetensors, regex, PyYAML, python-dotenv, pydantic-core, psycopg-binary, psycopg, protobuf, prometheus-client, Pillow, packaging, opentelemetry-api, numpy, narwhals, idna, hf-xet, h11, cloudpickle, click, charset_normalizer, certifi, annotated-types, uvicorn, scipy, requests, rank-bm25, pydantic, pgvector, opentelemetry-semantic-conventions, opentelemetry-proto, joblib, httpcore, googleapis-common-protos, anyio, starlette, scikit-learn, opentelemetry-sdk, opentelemetry-exporter-otlp-proto-common, huggingface-hub, httpx, tokenizers, opentelemetry-exporter-otlp-proto-http, fastapi, transformers, sentence-transformers
+#10 676.5 Successfully installed Pillow-13.0.0 PyYAML-6.0.2 annotated-types-0.8.0 anyio-4.16.0 certifi-2026.11.20 charset_normalizer-3.5.3 click-8.5.1 cloudpickle-3.1.3 fastapi-0.115.12 googleapis-common-protos-1.76.0 h11-0.16.0 hf-xet-1.8.2 httpcore-1.0.9 httpx-0.28.1 huggingface-hub-0.36.2 idna-3.22 joblib-1.6.0 narwhals-2.31.0 numpy-2.2.6 opentelemetry-api-1.42.1 opentelemetry-exporter-otlp-proto-common-1.42.1 opentelemetry-exporter-otlp-proto-http-1.42.1 opentelemetry-proto-1.42.1 opentelemetry-sdk-1.42.1 opentelemetry-semantic-conventions-0.63b1 packaging-26.4 pgvector-0.4.1 prometheus-client-0.25.0 protobuf-6.33.6 psycopg-3.3.10 psycopg-binary-3.3.10 pydantic-2.11.7 pydantic-core-2.33.2 python-dotenv-1.2.4 rank-bm25-0.2.2 regex-2026.12.10 requests-2.34.2 safetensors-0.8.0 scikit-learn-1.10.0 scipy-1.18.1 sentence-transformers-4.1.0 starlette-0.46.2 threadpoolctl-3.8.0 tokenizers-0.21.4 tqdm-4.70.1 transformers-4.52.4 typing-inspection-0.4.5 urllib3-2.8.0 uvicorn-0.34.3
+#10 676.5 WARNING: Running pip as the 'root' user can result in broken permissions and conflicting behaviour with the system package manager, possibly rendering your system unusable. It is recommended to use a virtual environment instead: https://pip.pypa.io/warnings/venv. Use the --root-user-action option if you know what you are doing and want to suppress this warning.
+#10 677.6 
+#10 677.6 [notice] A new release of pip is available: 25.0.1 -> 26.3.1
+#10 677.6 [notice] To update, run: pip install --upgrade pip
+#10 DONE 681.5s
+
+#11 [agent 5/5] COPY . .
+#11 DONE 0.5s
+
+#12 [agent] exporting to image
+#12 exporting layers
+#12 ...
+
+#13 [tools] exporting to image
+#13 ...
+
+#12 [agent] exporting to image
+#12 exporting layers 39.0s done
+#12 exporting manifest sha256:024f50dfc24a0f7729bb4cec548494e797316646c002900dad8a8b81666e5cd6 0.0s done
+#12 exporting config sha256:37b20b63c569f603cd7574774f0ab644625841565b601d7d2c4fa4982944b21b 0.0s done
+#12 exporting attestation manifest sha256:d5e0fd0a21c66a144a19a971c171dc8ad98c46f53301e98d4bf4a4d65acbda5c 0.0s done
+#12 exporting manifest list sha256:3fe501668ab3f4fa82e8b51339d855b49d0c97da79aed2e772f9839e3764b13f 0.0s done
+#12 naming to docker.io/library/nimbusdesk-hw3-app:local done
+#12 unpacking to docker.io/library/nimbusdesk-hw3-app:local
+#12 ...
+
+#13 [tools] exporting to image
+#13 exporting layers 39.0s done
+#13 exporting manifest sha256:4fbc35bee0c923aa4aa70a6465e7bd02f0906362da6e7d8f3cbc00ba2311adfd 0.0s done
+#13 exporting config sha256:0dbd8de67f3c73a2f62bf539fec1c7507e43a770605c501c8c843d4c6e49520d 0.0s done
+#13 exporting attestation manifest sha256:c22f104483ebd8994db67752ca66c9d0a45ab03d38563d5aedbf6b31e4ddbef4 0.0s done
+#13 exporting manifest list sha256:647ffb0bca1ca4c7e49eb31dff08eb83adda1cc37189268abfd97060f40f8417 0.0s done
+#13 naming to docker.io/library/nimbusdesk-hw3-app:local done
+#13 unpacking to docker.io/library/nimbusdesk-hw3-app:local 35.7s done
+#13 ...
+
+#12 [agent] exporting to image
+#12 unpacking to docker.io/library/nimbusdesk-hw3-app:local 36.1s done
+#12 ...
+
+#13 [tools] exporting to image
+#13 DONE 75.8s
+
+#12 [agent] exporting to image
+#12 DONE 76.8s
+
+#14 [tools] resolving provenance for metadata file
+#14 DONE 0.1s
+
+#15 [agent] resolving provenance for metadata file
+#15 DONE 0.0s
+ Image nimbusdesk-hw3-app:local Built 
+ Image nimbusdesk-hw3-app:local Built 
+docker compose -f compose.yaml -f compose.release.yaml --profile local up -d --wait postgres jaeger
+ Container mlops-hw3-postgres-1 Running 
+ Container mlops-hw3-jaeger-1 Running 
+ Container mlops-hw3-jaeger-1 Waiting 
+ Container mlops-hw3-postgres-1 Waiting 
+ Container mlops-hw3-postgres-1 Healthy 
+ Container mlops-hw3-jaeger-1 Healthy 
+docker compose -f compose.yaml -f compose.release.yaml --profile local run --rm --no-deps agent python -m tools.bootstrap
+ Volume mlops-hw3_embedding_cache Creating 
+ Volume mlops-hw3_embedding_cache Creating 
+ Volume mlops-hw3_embedding_cache Created 
+ Volume mlops-hw3_embedding_cache Created 
+ Container mlops-hw3-agent-run-d4c93a0f1aab Creating 
+ Container mlops-hw3-agent-run-d4c93a0f1aab Created 
+Indexed 27 documents; recomputed 0 embeddings
+docker compose -f compose.yaml -f compose.release.yaml --profile local up -d --wait tools
+ Container mlops-hw3-postgres-1 Running 
+ Container mlops-hw3-tools-1 Creating 
+ Container mlops-hw3-tools-1 Created 
+ Container mlops-hw3-postgres-1 Waiting 
+ Container mlops-hw3-postgres-1 Healthy 
+ Container mlops-hw3-tools-1 Starting 
+ Container mlops-hw3-tools-1 Started 
+ Container mlops-hw3-postgres-1 Waiting 
+ Container mlops-hw3-tools-1 Waiting 
+ Container mlops-hw3-postgres-1 Healthy 
+ Container mlops-hw3-tools-1 Healthy 
+docker compose -f compose.yaml -f compose.release.yaml --profile local run --rm --no-deps -e TRACE_ENABLED=0 -e RUN_INTEGRATION_TESTS=1 agent python -m tools.run_tests
+ Container mlops-hw3-agent-run-cde27d94a523 Creating 
+ Container mlops-hw3-agent-run-cde27d94a523 Created 
+test_citation (test_eval_helpers.EvaluationHelpers.test_citation) ... ok
+test_mix_is_balanced (test_eval_helpers.EvaluationHelpers.test_mix_is_balanced) ... ok
+test_no_judge_not_success (test_eval_helpers.EvaluationHelpers.test_no_judge_not_success) ... ok
+test_own_coverage (test_eval_helpers.EvaluationHelpers.test_own_coverage) ... ok
+test_percentile (test_eval_helpers.EvaluationHelpers.test_percentile) ... ok
+test_proxy_http_failure (test_eval_helpers.EvaluationHelpers.test_proxy_http_failure) ... ok
+test_proxy_llm_failure (test_eval_helpers.EvaluationHelpers.test_proxy_llm_failure) ... ok
+test_release_gate (test_eval_helpers.EvaluationHelpers.test_release_gate) ... ok
+test_http_tool_failure (test_fault_contracts.FaultContracts.test_http_tool_failure) ... Executing <Task pending name='Task-2' coro=<FaultContracts.test_http_tool_failure() running at /app/tests/test_fault_contracts.py:60> cb=[_run_until_complete_cb() at /usr/local/lib/python3.12/asyncio/base_events.py:181] created at /usr/local/lib/python3.12/asyncio/runners.py:100> took 2.564 seconds
+Executing <Task finished name='Task-2' coro=<FaultContracts.test_http_tool_failure() done, defined at /app/tests/test_fault_contracts.py:54> result=None created at /usr/local/lib/python3.12/asyncio/runners.py:100> took 0.480 seconds
+ok
+test_invalid_tool_call (test_fault_contracts.FaultContracts.test_invalid_tool_call) ... ok
+test_lost_write_response (test_fault_contracts.FaultContracts.test_lost_write_response) ... Executing <Task finished name='Task-12' coro=<FaultContracts.test_lost_write_response() done, defined at /app/tests/test_fault_contracts.py:75> result=None created at /usr/local/lib/python3.12/asyncio/runners.py:100> took 0.471 seconds
+ok
+test_stale_vector_memory (test_fault_contracts.FaultContracts.test_stale_vector_memory) ... '(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /BAAI/bge-m3/resolve/main/modules.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -5] No address associated with hostname)"))'), '(Request ID: 3ce50576-2c81-49d5-b15b-3b899329020b)')' thrown while requesting HEAD https://huggingface.co/BAAI/bge-m3/resolve/main/modules.json
+Retrying in 1s [Retry 1/5].
+'(MaxRetryError('HTTPSConnectionPool(host=\'huggingface.co\', port=443): Max retries exceeded with url: /BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/1_Pooling/config.json (Caused by NameResolutionError("HTTPSConnection(host=\'huggingface.co\', port=443): Failed to resolve \'huggingface.co\' ([Errno -5] No address associated with hostname)"))'), '(Request ID: 69d8ccd7-b12c-4fe9-89fe-2838022844bc)')' thrown while requesting HEAD https://huggingface.co/BAAI/bge-m3/resolve/5617a9f61b028005a4858fdac845db406aefb181/1_Pooling/config.json
+Retrying in 1s [Retry 1/5].
+Executing <Task finished name='Task-18' coro=<FaultContracts.test_stale_vector_memory() done, defined at /app/tests/test_fault_contracts.py:105> result=None created at /usr/local/lib/python3.12/asyncio/runners.py:100> took 1826.650 seconds
+ok
+test_vector_unavailable (test_fault_contracts.FaultContracts.test_vector_unavailable) ... Agent request 0551b135-478e-4680-bed0-4bc85c9d506b failed: OperationalError
+ok
+test_injected_http_error (test_fault_contracts.ProxyTests.test_injected_http_error) ... Executing <Task finished name='Task-30' coro=<ProxyTests.test_injected_http_error() done, defined at /app/tests/test_fault_contracts.py:13> result=None created at /usr/local/lib/python3.12/asyncio/runners.py:100> took 0.498 seconds
+ok
+test_internal_partial_retry (test_llm_retry.RetryTests.test_internal_partial_retry) ... ok
+test_no_retry_after_partial_callback (test_llm_retry.RetryTests.test_no_retry_after_partial_callback) ... ok
+test_permanent_error (test_llm_retry.RetryTests.test_permanent_error) ... ok
+test_recovers_429 (test_llm_retry.RetryTests.test_recovers_429) ... ok
+test_recovers_503_and_timeout (test_llm_retry.RetryTests.test_recovers_503_and_timeout) ... ok
+test_retries_bounded (test_llm_retry.RetryTests.test_retries_bounded) ... ok
+test_retry_after (test_llm_retry.RetryTests.test_retry_after) ... ok
+test_shared_attempt_budget (test_llm_retry.RetryTests.test_shared_attempt_budget) ... ok
+test_shared_output_budget (test_llm_retry.RetryTests.test_shared_output_budget) ... ok
+test_old_proposal_revoked_without_tool_call (test_proposal_revision.ProposalRevision.test_old_proposal_revoked_without_tool_call) ... ok
+test_access_boundaries (test_release_contracts.ReleaseContracts.test_access_boundaries) ... ok
+test_chat_replay_and_conflict (test_release_contracts.ReleaseContracts.test_chat_replay_and_conflict) ... ok
+test_unconfirmed_and_superseded (test_release_contracts.ReleaseContracts.test_unconfirmed_and_superseded) ... ok
+test_context_redacted (test_telemetry.TelemetryTests.test_context_redacted) ... ok
+test_exception_redacted (test_telemetry.TelemetryTests.test_exception_redacted) ... ok
+test_linked_spans (test_telemetry.TelemetryTests.test_linked_spans) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 1832.498s
+
+OK

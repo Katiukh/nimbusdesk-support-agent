@@ -1,0 +1,74 @@
+{
+  "version": "baseline-v1",
+  "config": {
+    "llm": {
+      "model": "Qwen/Qwen3-4B-Instruct-2507",
+      "temperature": 0.0,
+      "max_context_tokens": 8192
+    },
+    "embedding": {
+      "model": "BAAI/bge-m3",
+      "device": "cpu",
+      "dimension": 1024
+    },
+    "retrieval": {
+      "top_k": 3,
+      "rrf_k": 60,
+      "method": "dense"
+    },
+    "memory": {
+      "top_k": 3
+    },
+    "history": {
+      "max_messages": 10
+    },
+    "limits": {
+      "max_llm_calls": 6,
+      "max_tool_calls": 8,
+      "max_repeated_tool_calls": 2,
+      "max_output_tokens": 2048,
+      "max_input_tokens": 7000,
+      "max_concurrency": 8,
+      "request_timeout_seconds": 120,
+      "llm_timeout_seconds": 30,
+      "tool_timeout_seconds": 5,
+      "max_retries": 2
+    },
+    "generation": {
+      "self_review": true,
+      "max_draft_tokens": 512,
+      "max_review_tokens": 768
+    },
+    "version": "baseline-v1"
+  },
+  "concurrency": 4,
+  "requests": 30,
+  "warmup": 3,
+  "mix": [
+    [
+      "alice",
+      "Какой у меня тариф?"
+    ],
+    [
+      "alice",
+      "Каков максимальный размер файла на Team?"
+    ],
+    [
+      "boris",
+      "В каком состоянии сейчас вход в нашей организации?"
+    ],
+    [
+      "alice",
+      "Проверь статус моего T100."
+    ],
+    [
+      "boris",
+      "Как долго доступна корзина на Business?"
+    ],
+    [
+      "alice",
+      "Можно ли открыть публичную ссылку в нашей организации?"
+    ]
+  ],
+  "percentile": "nearest rank; p95 unstable for n=30"
+}

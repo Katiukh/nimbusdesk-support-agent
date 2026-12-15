@@ -1,0 +1,101 @@
+{
+  "session": "release-fb7f3380ca12411b82dc68afdc30aba6",
+  "message_count": 6,
+  "results": [
+    {
+      "answer": "У вас тариф «Team». В регионе eu вы используете 480 ГБ из лимита в 500 ГБ хранилища.",
+      "sources": [],
+      "tool_calls": [
+        {
+          "name": "get_account",
+          "arguments": "{}",
+          "ok": true,
+          "latency_seconds": 0.021127914000317105
+        }
+      ],
+      "proposal": null,
+      "config_version": "baseline-v1",
+      "self_review": true,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 3686,
+        "output_tokens": 110,
+        "llm_steps": 3,
+        "llm_retries": 0,
+        "failed_attempt_output_reservation": 0
+      },
+      "latency_seconds": 15.230196802000137,
+      "request_id": "75d1e634-21ad-4bc2-9c96-736d5906bc5c",
+      "ttft_seconds": 14.283142532000056,
+      "trace_id": "ddf692ca7d7cd6fcf85905c0c865b28b"
+    },
+    {
+      "answer": "У вашей организации квота на хранилище составляет 500 ГБ. Вы уже использовали 480 ГБ, что оставляет 20 ГБ свободного пространства.",
+      "sources": [],
+      "tool_calls": [],
+      "proposal": null,
+      "config_version": "candidate-v1",
+      "self_review": true,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 2068,
+        "output_tokens": 108,
+        "llm_steps": 2,
+        "llm_retries": 0,
+        "failed_attempt_output_reservation": 0
+      },
+      "latency_seconds": 8.77331567300007,
+      "request_id": "9316f0bc-b998-491b-a25f-0c22628c6214",
+      "ttft_seconds": 7.724555538999994,
+      "trace_id": "bb779263a47b73e8fc8d278501f9fc6e"
+    },
+    {
+      "usage": {
+        "llm_calls": 3,
+        "llm_steps": 3,
+        "llm_retries": 0,
+        "input_tokens": 3686,
+        "output_tokens": 110,
+        "failed_attempt_output_reservation": 0
+      },
+      "answer": "У вас тариф «Team». В регионе eu вы используете 480 ГБ из лимита в 500 ГБ хранилища.",
+      "sources": [],
+      "proposal": null,
+      "trace_id": "ddf692ca7d7cd6fcf85905c0c865b28b",
+      "request_id": "75d1e634-21ad-4bc2-9c96-736d5906bc5c",
+      "tool_calls": [
+        {
+          "ok": true,
+          "name": "get_account",
+          "arguments": "{}",
+          "latency_seconds": 0.021127914000317105
+        }
+      ],
+      "self_review": true,
+      "ttft_seconds": 14.283142532000056,
+      "config_version": "baseline-v1",
+      "latency_seconds": 15.230196802000137
+    },
+    {
+      "answer": "У вашей организации квота на хранилище составляет 500 ГБ. Вы использовали 480 ГБ, осталось 20 ГБ.",
+      "sources": [],
+      "tool_calls": [],
+      "proposal": null,
+      "config_version": "baseline-v1",
+      "self_review": true,
+      "usage": {
+        "llm_calls": 2,
+        "input_tokens": 2210,
+        "output_tokens": 94,
+        "llm_steps": 2,
+        "llm_retries": 0,
+        "failed_attempt_output_reservation": 0
+      },
+      "latency_seconds": 8.367829343000267,
+      "request_id": "6bbf6ce1-3ecc-4e62-bea4-31d623b8a76f",
+      "ttft_seconds": 7.470702511000127,
+      "trace_id": "96f17e6f57e26cd238f759c513e1a795"
+    }
+  ],
+  "replay_equal": true
+}

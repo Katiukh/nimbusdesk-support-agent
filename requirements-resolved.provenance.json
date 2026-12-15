@@ -1,0 +1,174 @@
+{
+  "verification_date": "2026-12-15",
+  "verified_at_utc": "2026-12-15T09:16:39.034822+00:00",
+  "source": "Application image nimbusdesk-hw3-app:local, independently verified using pip freeze in an isolated container with networking disabled. Not the current local .venv.",
+  "original_export_command": null,
+  "original_export_command_note": "The supplied freeze has no command transcript. Its bytes were independently reproduced from the identified application image.",
+  "verification_artifact": "reports/container-environment.json",
+  "verification_command": "docker run --rm --network none --entrypoint python sha256:3fe501668ab3f4fa82e8b51339d855b49d0c97da79aed2e772f9839e3764b13f -c 'import sys,json,hashlib,subprocess,platform,datetime\nfrom pathlib import Path\nfrom importlib import metadata\nfiles=[\"configs/common.yaml\",\"configs/baseline.yaml\",\"configs/candidate.yaml\",\"app/prompts.py\",\"app/tools.py\",\"app/retrieval.py\",\"app/agent.py\",\"db/schema.sql\",\"data/knowledge.jsonl\",\"Dockerfile\",\"requirements-release.txt\",\"tools/evaluate.py\"]\nresult={\"captured_at_utc\":datetime.datetime.now(datetime.timezone.utc).isoformat(),\"purpose\":\"metadata only; no application, LLM or database started\",\"python\":sys.version,\"executable\":sys.executable,\"prefix\":sys.prefix,\"base_prefix\":sys.base_prefix,\"platform\":platform.platform(),\"os_release\":Path(\"/etc/os-release\").read_text(),\"working_directory\":str(Path.cwd()),\"pip_freeze_command\":[sys.executable,\"-m\",\"pip\",\"freeze\"],\"pip_freeze\":subprocess.check_output([sys.executable,\"-m\",\"pip\",\"freeze\"],text=True),\"installed_distributions\":{d.metadata[\"Name\"]:d.version for d in metadata.distributions()},\"file_sha256\":{f:hashlib.sha256((Path(\"/app\")/f).read_bytes()).hexdigest() if (Path(\"/app\")/f).exists() else None for f in files}}\nprint(json.dumps(result,ensure_ascii=False,indent=2))\n'",
+  "image": {
+    "reference": "nimbusdesk-hw3-app:local",
+    "id": "sha256:3fe501668ab3f4fa82e8b51339d855b49d0c97da79aed2e772f9839e3764b13f",
+    "repo_digests": [
+      "nimbusdesk-hw3-app@sha256:3fe501668ab3f4fa82e8b51339d855b49d0c97da79aed2e772f9839e3764b13f"
+    ],
+    "created_utc": "2026-12-12T03:01:01.98940093Z",
+    "inspect_command": "docker image inspect nimbusdesk-hw3-app:local --format '{{json .Id}} {{json .RepoDigests}} {{json .Created}}'"
+  },
+  "python": "3.12.11 (main, Sep 30 2025, 00:38:52) [GCC 14.2.0]",
+  "python_executable": "/usr/local/bin/python",
+  "python_prefix": "/usr/local",
+  "container_os": "Debian GNU/Linux 13 (trixie), DEBIAN_VERSION_FULL=13.1",
+  "host_environment": {
+    "artifact": "reports/environment.txt",
+    "captured_at": "2026-12-15T18:14:24+09:00",
+    "os": "Ubuntu 24.04.4 LTS (Noble Numbat), WSL2",
+    "kernel": "6.6.87.2-microsoft-standard-WSL2",
+    "host_python": "3.12.3",
+    "docker_client": "29.9.3",
+    "docker_engine": "29.9.3",
+    "docker_desktop": "4.99.0 (245822)",
+    "docker_compose": "v5.7.0",
+    "gpu": "NVIDIA GeForce RTX 5060 Ti",
+    "gpu_memory_mib": 16311,
+    "nvidia_smi": "610.57.01",
+    "nvidia_kmd": "610.88",
+    "cuda_umd": "13.3",
+    "compose_container_and_image_lists_empty": true,
+    "terminal_control_sequences_present": true,
+    "scope": "Host snapshot on 2026-12-15; not evidence of the original experiment runtime or a workload resource benchmark."
+  },
+  "freeze_sha256": "674befb076b01eefc1ebcbf740b4ecc95be789c1acff5fac9b75052fff0f7126",
+  "freeze_package_count": 59,
+  "container_freeze_byte_identical": true,
+  "diff_from_release": {},
+  "dockerfile_torch_pin": "2.7.1",
+  "container_torch": "2.7.1+cpu",
+  "diff_from_current_local_venv": {
+    "fastapi": {
+      "local": "0.167.0",
+      "container": "0.115.12"
+    },
+    "httpx": {
+      "local": "0.29.0",
+      "container": "0.28.1"
+    },
+    "huggingface-hub": {
+      "local": "2.7.0",
+      "container": "0.36.2"
+    },
+    "numpy": {
+      "local": "2.5.5",
+      "container": "2.2.6"
+    },
+    "pgvector": {
+      "local": "0.5.1",
+      "container": "0.4.1"
+    },
+    "pillow": {
+      "local": null,
+      "container": "13.0.0"
+    },
+    "pydantic": {
+      "local": "2.14.4",
+      "container": "2.11.7"
+    },
+    "pydantic-core": {
+      "local": "2.50.5",
+      "container": "2.33.2"
+    },
+    "pyyaml": {
+      "local": "6.0.4",
+      "container": "6.0.2"
+    },
+    "sentence-transformers": {
+      "local": "6.3.0",
+      "container": "4.1.0"
+    },
+    "starlette": {
+      "local": "1.10.0",
+      "container": "0.46.2"
+    },
+    "tokenizers": {
+      "local": "0.23.3",
+      "container": "0.21.4"
+    },
+    "torch": {
+      "local": "2.15.0+cpu",
+      "container": "2.7.1+cpu"
+    },
+    "transformers": {
+      "local": "5.27.0",
+      "container": "4.52.4"
+    },
+    "uvicorn": {
+      "local": "0.56.0",
+      "container": "0.34.3"
+    }
+  },
+  "build_log_comparison": {
+    "artifact": "reports/final-tests.log",
+    "package_count": 59,
+    "all_freeze_versions_match_saved_install_output": true,
+    "scope": "Corroborates the saved Docker build/test environment; does not prove dependencies of the earlier real-model eval runs."
+  },
+  "experiment_manifest_comparison": {
+    "reports/results/baseline-all-20261211-205313-dff884/manifest.json": {
+      "run_time_utc": "2026-12-11T11:53:13Z",
+      "commit": "bc7cb1af0922c35d6da45e389a0636fc8edb159053c933e06f5449040495b0a2",
+      "config_name": "baseline",
+      "file_hash_matches": {
+        "configs/common.yaml": true,
+        "configs/baseline.yaml": true,
+        "app/prompts.py": true,
+        "app/tools.py": true,
+        "app/retrieval.py": true,
+        "app/agent.py": true,
+        "db/schema.sql": true,
+        "data/knowledge.jsonl": true
+      },
+      "matched_files": 8,
+      "total_files": 8,
+      "image_id_recorded": false,
+      "python_or_dependency_lock_recorded": false
+    },
+    "reports/results/candidate-all-20261211-205956-ebbc48/manifest.json": {
+      "run_time_utc": "2026-12-11T11:59:56Z",
+      "commit": "bc7cb1af0922c35d6da45e389a0636fc8edb159053c933e06f5449040495b0a2",
+      "config_name": "candidate",
+      "file_hash_matches": {
+        "configs/common.yaml": true,
+        "configs/candidate.yaml": true,
+        "app/prompts.py": true,
+        "app/tools.py": true,
+        "app/retrieval.py": true,
+        "app/agent.py": true,
+        "db/schema.sql": true,
+        "data/knowledge.jsonl": true
+      },
+      "matched_files": 8,
+      "total_files": 8,
+      "image_id_recorded": false,
+      "python_or_dependency_lock_recorded": false
+    }
+  },
+  "original_experiment_environment": null,
+  "original_experiment_environment_status": "Partially corroborated: all 8 recorded file hashes match each selected manifest. Container image identity and original Python/dependency versions cannot be verified because manifests omit them. Current image was created after the 2026-12-11 eval runs.",
+  "limitations": [
+    "The application image is not the vLLM image; torch==2.7.1+cpu describes the agent/embeddings environment, not the LLM GPU runtime.",
+    "Manifests do not record image IDs/digests, complete dependency versions, Python, driver or model weight revisions. Exact original runtime identity is not proven.",
+    "The host snapshot contains empty compose lists; running service state at that instant is not proven.",
+    "pip freeze pins Python packages but is not a hash-locked specification of system libraries or Docker base layers.",
+    "The manifest comparison covers only its eight listed files per version, not every source file in the application or the complete build context."
+  ],
+  "artifact_sha256": {
+    "requirements-resolved.txt": "674befb076b01eefc1ebcbf740b4ecc95be789c1acff5fac9b75052fff0f7126",
+    "reports/environment.txt": "3e6ea1b17cfed8f4add24e25a690d6ad141d8e70b3de809c81fd2e4a13cb62fd",
+    "reports/container-environment.json": "a773d1981dcfe3fbac1080285a6e77e6060cf28bc9ba5095dc325fe39b86a740",
+    "reports/final-tests.log": "754b03682e13343dba9db4bfe7a878f94c4d8bb6c4995db0ba030bd7b3985eb9",
+    "requirements-release.txt": "b5cc117f66d153d32bbe4deaac5625951208a544ae6405170af2c0c68bfb3201",
+    "Dockerfile": "0a2c82f602cfe4c73ebf9a8d22ecd66f396abbce2725f5b843da0289ab84de0e",
+    "compose.yaml": "e39e484116e3a7bef74d559cef20d70bf414b81c759c87aff6419dc54d030e5b",
+    "compose.release.yaml": "80c4e7693693f4b08c294e0f485635517d1427b1b0c5a62c835b9ece6779662e"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "config": "baseline-v1",
+  "concurrency": 8,
+  "requests": 30,
+  "successes": 30,
+  "errors": 0,
+  "elapsed_seconds": 24.16574753600071,
+  "throughput_rps": 1.2414265255112744,
+  "success_rps": 1.2414265255112744,
+  "ttft_n": 30,
+  "ttft_p50": 3.331674070999725,
+  "ttft_p95": 5.55272160000095,
+  "duration_p50": 5.694291773997975,
+  "duration_p95": 9.481669996999699
+}

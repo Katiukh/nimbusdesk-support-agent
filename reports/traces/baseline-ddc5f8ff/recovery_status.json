@@ -1,0 +1,11 @@
+{
+  "checked_date": "2026-12-15",
+  "trace_id": "c9410b54d9b97e6d97bd9465b207354f",
+  "url": "http://127.0.0.1:16686/api/traces/c9410b54d9b97e6d97bd9465b207354f",
+  "sandbox_result": "curl exit 7: connection failed",
+  "outside_sandbox_result": "curl exit 28: timeout after 10 seconds",
+  "docker_status": "Docker Desktop Linux engine named pipe unavailable",
+  "restored": false,
+  "existing_retry_json_preserved": true,
+  "limitation": "Existing export has 7 spans including 3 llm.attempt; manifest reports 4 LLM attempts. Root chat.request and closing spans missing. No new model requests were made."
+}

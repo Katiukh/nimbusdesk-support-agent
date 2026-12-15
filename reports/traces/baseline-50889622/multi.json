@@ -1,0 +1,579 @@
+{
+  "data": [
+    {
+      "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+      "spans": [
+        {
+          "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+          "spanID": "12f3b045e01d8a71",
+          "operationName": "fastapi.dependencies",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+              "spanID": "2a99b0061c550a31"
+            }
+          ],
+          "startTime": 1796995568675874,
+          "duration": 10878,
+          "tags": [
+            {
+              "key": "code.function.name",
+              "type": "string",
+              "value": "app.main.chat"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "fastapi"
+            },
+            {
+              "key": "otel.scope.version",
+              "type": "string",
+              "value": "0.167.0"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=2a99b0061c550a31; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+          "spanID": "7710919741810e6e",
+          "operationName": "llm.attempt",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+              "spanID": "fc14c802fbd15692"
+            }
+          ],
+          "startTime": 1796995569388818,
+          "duration": 1124534,
+          "tags": [
+            {
+              "key": "context.snapshot",
+              "type": "string",
+              "value": "[{\"role\": \"system\", \"chars\": 2418}, {\"role\": \"user\", \"chars\": 51}, {\"role\": \"assistant\", \"chars\": 0, \"tools\": [\"get_account\"]}, {\"role\": \"tool\", \"chars\": 150}]"
+            },
+            {
+              "key": "llm.completion_tokens",
+              "type": "int64",
+              "value": 35
+            },
+            {
+              "key": "llm.cost_status",
+              "type": "string",
+              "value": "not_estimated_local_model"
+            },
+            {
+              "key": "llm.finish_reason",
+              "type": "string",
+              "value": "tool_calls"
+            },
+            {
+              "key": "llm.max_tokens",
+              "type": "int64",
+              "value": 512
+            },
+            {
+              "key": "llm.model",
+              "type": "string",
+              "value": "Qwen/Qwen3-4B-Instruct-2507"
+            },
+            {
+              "key": "llm.phase",
+              "type": "string",
+              "value": "agent"
+            },
+            {
+              "key": "llm.prompt_tokens",
+              "type": "int64",
+              "value": 1611
+            },
+            {
+              "key": "llm.prompt_version",
+              "type": "string",
+              "value": "support-v5"
+            },
+            {
+              "key": "llm.retry_index",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "llm.seed",
+              "type": "int64",
+              "value": 42
+            },
+            {
+              "key": "llm.temperature",
+              "type": "float64",
+              "value": 0
+            },
+            {
+              "key": "llm.ttft_seconds",
+              "type": "float64",
+              "value": 0.3719774720011628
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "status",
+              "type": "string",
+              "value": "ok"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc14c802fbd15692; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+          "spanID": "368333b2636089ac",
+          "operationName": "tool.search_knowledge",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+              "spanID": "fc14c802fbd15692"
+            }
+          ],
+          "startTime": 1796995570513641,
+          "duration": 56337,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "retrieval.corpus_sha256",
+              "type": "string",
+              "value": "69820e08330a781f8924c40be9cf126d8887379cf5935cff9b113964c1c34a8b"
+            },
+            {
+              "key": "retrieval.filters",
+              "type": "string",
+              "value": "latest,current,public or own tenant,operator requires operator role"
+            },
+            {
+              "key": "retrieval.method",
+              "type": "string",
+              "value": "dense"
+            },
+            {
+              "key": "retrieval.results",
+              "type": "string",
+              "value": "[{\"document_id\": \"upload_limits\", \"version\": 2, \"chunk_id\": 0, \"score\": 0.7609930776957837}, {\"document_id\": \"storage_quota\", \"version\": 1, \"chunk_id\": 0, \"score\": 0.6716090440750122}, {\"document_id\": \"api_limits\", \"version\": 2, \"chunk_id\": 0, \"score\": 0.6148818731307983}]"
+            },
+            {
+              "key": "retrieval.role",
+              "type": "string",
+              "value": "user"
+            },
+            {
+              "key": "retrieval.top_k",
+              "type": "int64",
+              "value": 3
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.name",
+              "type": "string",
+              "value": "search_knowledge"
+            },
+            {
+              "key": "tool.ok",
+              "type": "bool",
+              "value": true
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc14c802fbd15692; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+          "spanID": "698bbadf091033de",
+          "operationName": "llm.attempt",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+              "spanID": "fc14c802fbd15692"
+            }
+          ],
+          "startTime": 1796995570570123,
+          "duration": 4821918,
+          "tags": [
+            {
+              "key": "context.snapshot",
+              "type": "string",
+              "value": "[{\"role\": \"system\", \"chars\": 2418}, {\"role\": \"user\", \"chars\": 51}, {\"role\": \"assistant\", \"chars\": 0, \"tools\": [\"get_account\"]}, {\"role\": \"tool\", \"chars\": 150}, {\"role\": \"assistant\", \"chars\": 0, \"tools\": [\"search_knowledge\"]}, {\"role\": \"tool\", \"chars\": 1259}]"
+            },
+            {
+              "key": "llm.completion_tokens",
+              "type": "int64",
+              "value": 141
+            },
+            {
+              "key": "llm.cost_status",
+              "type": "string",
+              "value": "not_estimated_local_model"
+            },
+            {
+              "key": "llm.finish_reason",
+              "type": "string",
+              "value": "stop"
+            },
+            {
+              "key": "llm.max_tokens",
+              "type": "int64",
+              "value": 512
+            },
+            {
+              "key": "llm.model",
+              "type": "string",
+              "value": "Qwen/Qwen3-4B-Instruct-2507"
+            },
+            {
+              "key": "llm.phase",
+              "type": "string",
+              "value": "agent"
+            },
+            {
+              "key": "llm.prompt_tokens",
+              "type": "int64",
+              "value": 2143
+            },
+            {
+              "key": "llm.prompt_version",
+              "type": "string",
+              "value": "support-v5"
+            },
+            {
+              "key": "llm.retry_index",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "llm.seed",
+              "type": "int64",
+              "value": 42
+            },
+            {
+              "key": "llm.temperature",
+              "type": "float64",
+              "value": 0
+            },
+            {
+              "key": "llm.ttft_seconds",
+              "type": "float64",
+              "value": 0.20056542199745309
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "status",
+              "type": "string",
+              "value": "ok"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc14c802fbd15692; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+          "spanID": "0a03baeaf76bda75",
+          "operationName": "history.load",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+              "spanID": "fc14c802fbd15692"
+            }
+          ],
+          "startTime": 1796995568700231,
+          "duration": 10195,
+          "tags": [
+            {
+              "key": "history.messages",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc14c802fbd15692; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+          "spanID": "f74e6f225e706e4d",
+          "operationName": "memory.search",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+              "spanID": "fc14c802fbd15692"
+            }
+          ],
+          "startTime": 1796995568710513,
+          "duration": 61865,
+          "tags": [
+            {
+              "key": "memory.count",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "memory.top_k",
+              "type": "int64",
+              "value": 3
+            },
+            {
+              "key": "memory.versions",
+              "type": "string",
+              "value": "[]"
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc14c802fbd15692; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+          "spanID": "35117779a940facc",
+          "operationName": "llm.attempt",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+              "spanID": "fc14c802fbd15692"
+            }
+          ],
+          "startTime": 1796995568772974,
+          "duration": 566078,
+          "tags": [
+            {
+              "key": "context.snapshot",
+              "type": "string",
+              "value": "[{\"role\": \"system\", \"chars\": 2418}, {\"role\": \"user\", \"chars\": 51}]"
+            },
+            {
+              "key": "llm.completion_tokens",
+              "type": "int64",
+              "value": 16
+            },
+            {
+              "key": "llm.cost_status",
+              "type": "string",
+              "value": "not_estimated_local_model"
+            },
+            {
+              "key": "llm.finish_reason",
+              "type": "string",
+              "value": "tool_calls"
+            },
+            {
+              "key": "llm.max_tokens",
+              "type": "int64",
+              "value": 512
+            },
+            {
+              "key": "llm.model",
+              "type": "string",
+              "value": "Qwen/Qwen3-4B-Instruct-2507"
+            },
+            {
+              "key": "llm.phase",
+              "type": "string",
+              "value": "agent"
+            },
+            {
+              "key": "llm.prompt_tokens",
+              "type": "int64",
+              "value": 1521
+            },
+            {
+              "key": "llm.prompt_version",
+              "type": "string",
+              "value": "support-v5"
+            },
+            {
+              "key": "llm.retry_index",
+              "type": "int64",
+              "value": 0
+            },
+            {
+              "key": "llm.seed",
+              "type": "int64",
+              "value": 42
+            },
+            {
+              "key": "llm.temperature",
+              "type": "float64",
+              "value": 0
+            },
+            {
+              "key": "llm.ttft_seconds",
+              "type": "float64",
+              "value": 0.3615251680021174
+            },
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "status",
+              "type": "string",
+              "value": "ok"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc14c802fbd15692; skipping clock skew adjustment"
+          ]
+        },
+        {
+          "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+          "spanID": "fb205fcc106f99d9",
+          "operationName": "tool.get_account",
+          "references": [
+            {
+              "refType": "CHILD_OF",
+              "traceID": "4f3541e1c3b781396d66221b8fc1cd1e",
+              "spanID": "fc14c802fbd15692"
+            }
+          ],
+          "startTime": 1796995569339321,
+          "duration": 49197,
+          "tags": [
+            {
+              "key": "otel.scope.name",
+              "type": "string",
+              "value": "nimbusdesk"
+            },
+            {
+              "key": "span.kind",
+              "type": "string",
+              "value": "internal"
+            },
+            {
+              "key": "tool.name",
+              "type": "string",
+              "value": "get_account"
+            },
+            {
+              "key": "tool.ok",
+              "type": "bool",
+              "value": true
+            },
+            {
+              "key": "tool.safe_facts",
+              "type": "string",
+              "value": "{\"plan\": \"Team\", \"region\": \"eu\", \"storage_used_gib\": 480.0, \"storage_limit_gib\": 500.0}"
+            }
+          ],
+          "logs": [],
+          "processID": "p1",
+          "warnings": [
+            "invalid parent span IDs=fc14c802fbd15692; skipping clock skew adjustment"
+          ]
+        }
+      ],
+      "processes": {
+        "p1": {
+          "serviceName": "nimbusdesk-agent",
+          "tags": [
+            {
+              "key": "telemetry.sdk.language",
+              "type": "string",
+              "value": "python"
+            },
+            {
+              "key": "telemetry.sdk.name",
+              "type": "string",
+              "value": "opentelemetry"
+            },
+            {
+              "key": "telemetry.sdk.version",
+              "type": "string",
+              "value": "1.42.1"
+            }
+          ]
+        }
+      },
+      "warnings": null
+    }
+  ],
+  "total": 0,
+  "limit": 0,
+  "offset": 0,
+  "errors": null
+}

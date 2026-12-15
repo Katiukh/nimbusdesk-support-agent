@@ -1,0 +1,4 @@
+version: baseline-v1
+
+retrieval:
+  method: dense

@@ -1,0 +1,42 @@
+Preparation date: 2026-12-15 (Asia/Yakutsk)
+Command: PYTHONDONTWRITEBYTECODE=1 RUN_INTEGRATION_TESTS=0 TRACE_ENABLED=0 .venv/bin/python -B -m unittest discover -s tests -v
+The first sandbox run failed with PermissionError on three local HTTP proxy tests.
+The same command was rerun outside the sandbox with loopback sockets allowed.
+Below is the captured final output chunk of that successful run (not the full log).
+ok
+test_release_gate (test_eval_helpers.EvaluationHelpers.test_release_gate) ... ok
+test_http_tool_failure (test_fault_contracts.FaultContracts.test_http_tool_failure) ... skipped 'Set RUN_INTEGRATION_TESTS=1 with local DB and Tools API running'
+test_invalid_tool_call (test_fault_contracts.FaultContracts.test_invalid_tool_call) ... skipped 'Set RUN_INTEGRATION_TESTS=1 with local DB and Tools API running'
+test_lost_write_response (test_fault_contracts.FaultContracts.test_lost_write_response) ... skipped 'Set RUN_INTEGRATION_TESTS=1 with local DB and Tools API running'
+test_stale_vector_memory (test_fault_contracts.FaultContracts.test_stale_vector_memory) ... skipped 'Set RUN_INTEGRATION_TESTS=1 with local DB and Tools API running'
+test_vector_unavailable (test_fault_contracts.FaultContracts.test_vector_unavailable) ... skipped 'Set RUN_INTEGRATION_TESTS=1 with local DB and Tools API running'
+test_injected_http_error (test_fault_contracts.ProxyTests.test_injected_http_error) ... Executing <Task finished name='Task-2' coro=<ProxyTests.test_injected_http_error() done, defined at /home/katyukh/projects/mlops-course/mlops-hw3/tests/test_fault_contracts.py:13> result=None created at /usr/lib/python3.12/asyncio/runners.py:100> took 0.540 seconds
+ok
+test_internal_partial_retry (test_llm_retry.RetryTests.test_internal_partial_retry) ... ok
+test_no_retry_after_partial_callback (test_llm_retry.RetryTests.test_no_retry_after_partial_callback) ... ok
+test_permanent_error (test_llm_retry.RetryTests.test_permanent_error) ... ok
+test_recovers_429 (test_llm_retry.RetryTests.test_recovers_429) ... ok
+test_recovers_503_and_timeout (test_llm_retry.RetryTests.test_recovers_503_and_timeout) ... ok
+test_retries_bounded (test_llm_retry.RetryTests.test_retries_bounded) ... ok
+test_retry_after (test_llm_retry.RetryTests.test_retry_after) ... ok
+test_shared_attempt_budget (test_llm_retry.RetryTests.test_shared_attempt_budget) ... ok
+test_shared_output_budget (test_llm_retry.RetryTests.test_shared_output_budget) ... ok
+test_old_proposal_revoked_without_tool_call (test_proposal_revision.ProposalRevision.test_old_proposal_revoked_without_tool_call) ... skipped 'Set RUN_INTEGRATION_TESTS=1'
+test_access_boundaries (test_release_contracts.ReleaseContracts.test_access_boundaries) ... skipped 'Set RUN_INTEGRATION_TESTS=1'
+test_chat_replay_and_conflict (test_release_contracts.ReleaseContracts.test_chat_replay_and_conflict) ... skipped 'Set RUN_INTEGRATION_TESTS=1'
+test_unconfirmed_and_superseded (test_release_contracts.ReleaseContracts.test_unconfirmed_and_superseded) ... skipped 'Set RUN_INTEGRATION_TESTS=1'
+test_agreement_counts_each_dimension_and_joint_pairs (test_report_agreement.AuditAgreementTests.test_agreement_counts_each_dimension_and_joint_pairs) ... ok
+test_invalid_and_missing_judge_are_not_disagreements (test_report_agreement.AuditAgreementTests.test_invalid_and_missing_judge_are_not_disagreements) ... ok
+test_subset_excludes_other_cases_orphan_and_unfilled_audit (test_report_agreement.AuditAgreementTests.test_subset_excludes_other_cases_orphan_and_unfilled_audit) ... ok
+test_context_redacted (test_telemetry.TelemetryTests.test_context_redacted) ... ok
+test_exception_redacted (test_telemetry.TelemetryTests.test_exception_redacted) ... ok
+test_linked_spans (test_telemetry.TelemetryTests.test_linked_spans) ... ok
+
+----------------------------------------------------------------------
+Ran 33 tests in 1.674s
+
+OK (skipped=9)
+
+Fixture validation: python3 -B tools/validate_data.py
+OK: 27 documents; 22 current; 4 identities; 48 scenarios.
+Fixture consistency only; application correctness and LLM quality are not evaluated.

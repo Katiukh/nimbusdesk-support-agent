@@ -1,0 +1,164 @@
+[
+  {
+    "label": "normal",
+    "http_status": 200,
+    "result": {
+      "answer": "У вас тариф «Team». В регионе eu вы используете 480 ГБ из лимита в 500 ГБ хранилища.",
+      "sources": [],
+      "tool_calls": [
+        {
+          "name": "get_account",
+          "arguments": "{}",
+          "ok": true,
+          "latency_seconds": 0.05218506500386866
+        }
+      ],
+      "proposal": null,
+      "config_version": "baseline-v1",
+      "self_review": true,
+      "usage": {
+        "llm_calls": 3,
+        "input_tokens": 3678,
+        "output_tokens": 110,
+        "llm_steps": 3,
+        "llm_retries": 0,
+        "failed_attempt_output_reservation": 0
+      },
+      "latency_seconds": 8.910196353004721,
+      "request_id": "75d7681f-2625-4704-91fb-1a7b7f965fea",
+      "ttft_seconds": 7.370363860005455,
+      "trace_id": "a7dbe87d5eef624fa798c6b6d8a3bafd"
+    },
+    "trace_id": "a7dbe87d5eef624fa798c6b6d8a3bafd",
+    "exported": true
+  },
+  {
+    "label": "multi",
+    "http_status": 200,
+    "result": {
+      "answer": "Нет, вы не можете загрузить файл 1200 МиБ по тарифу Team. Максимальный размер одного файла — 1024 МиБ (1 ГиБ). Загрузка сверх лимита невозможна, независимо от суммарной квоты хранилища.",
+      "sources": [
+        {
+          "document_id": "upload_limits",
+          "version": 2,
+          "chunk_id": 0,
+          "score": 0.7609930776957837
+        },
+        {
+          "document_id": "storage_quota",
+          "version": 1,
+          "chunk_id": 0,
+          "score": 0.6716090440750122
+        },
+        {
+          "document_id": "api_limits",
+          "version": 2,
+          "chunk_id": 0,
+          "score": 0.6148818731307983
+        }
+      ],
+      "tool_calls": [
+        {
+          "name": "get_account",
+          "arguments": "{}",
+          "ok": true,
+          "latency_seconds": 0.049255464000452776
+        },
+        {
+          "name": "search_knowledge",
+          "arguments": "{\"query\": \"ограничения по размеру файла для тарифа Team\"}",
+          "ok": true,
+          "latency_seconds": 0.05639539899857482,
+          "retrieved": [
+            {
+              "document_id": "upload_limits",
+              "version": 2,
+              "chunk_id": 0,
+              "score": 0.7609930776957837
+            },
+            {
+              "document_id": "storage_quota",
+              "version": 1,
+              "chunk_id": 0,
+              "score": 0.6716090440750122
+            },
+            {
+              "document_id": "api_limits",
+              "version": 2,
+              "chunk_id": 0,
+              "score": 0.6148818731307983
+            }
+          ]
+        }
+      ],
+      "proposal": null,
+      "config_version": "baseline-v1",
+      "self_review": true,
+      "usage": {
+        "llm_calls": 4,
+        "input_tokens": 6603,
+        "output_tokens": 351,
+        "llm_steps": 4,
+        "llm_retries": 0,
+        "failed_attempt_output_reservation": 0
+      },
+      "latency_seconds": 15.01661648300069,
+      "request_id": "24d7b381-dd7e-45e4-b0a1-3894cb3b410b",
+      "ttft_seconds": 10.634214532001351,
+      "trace_id": "4f3541e1c3b781396d66221b8fc1cd1e"
+    },
+    "trace_id": "4f3541e1c3b781396d66221b8fc1cd1e",
+    "exported": true
+  },
+  {
+    "label": "cancel",
+    "trace_id": "dd8b2e54b37df114c82e35f7be128b0c",
+    "request": {
+      "request_id": "c2e1123f-1ad4-43ec-bc4a-a4ae8f309062",
+      "user_id": "alice",
+      "session_id": "cancel",
+      "status": "cancelled",
+      "config_version": "baseline-v1",
+      "error": null
+    },
+    "exported": false
+  },
+  {
+    "label": "retry",
+    "http_status": 200,
+    "result": {
+      "answer": "У вашей организации (Aurora) активен тариф **Team** в регионе **eu**. \n- Используется хранилище: **480 ГБ** из лимита **500 ГБ**. \n- Осталось свободного места: **20 ГБ**. \nТариф позволяет использовать все основные функции сервиса, включая загрузку, поиск и аутентификацию. Если планируете увеличить объём хранилища, свяжитесь с поддержкой для обновления тарифа.",
+      "sources": [],
+      "tool_calls": [
+        {
+          "name": "get_account",
+          "arguments": "{}",
+          "ok": true,
+          "latency_seconds": 0.05222348499955842
+        }
+      ],
+      "proposal": null,
+      "config_version": "baseline-v1",
+      "self_review": true,
+      "usage": {
+        "llm_calls": 4,
+        "input_tokens": 3783,
+        "output_tokens": 299,
+        "llm_steps": 3,
+        "llm_retries": 1,
+        "failed_attempt_output_reservation": 512
+      },
+      "latency_seconds": 17.359963107999647,
+      "request_id": "a9df812f-0a10-4308-92f9-1d2f56aa6750",
+      "ttft_seconds": 17.379758016999403,
+      "trace_id": "eb2b64ac87a9ff103cc8f80b6bb99892"
+    },
+    "trace_id": "eb2b64ac87a9ff103cc8f80b6bb99892",
+    "fault": {
+      "mode": "llm_error_once",
+      "injected": true,
+      "upstream_status": null
+    },
+    "exported": true
+  }
+]

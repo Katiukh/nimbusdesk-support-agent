@@ -1,0 +1,4 @@
+version: candidate-v1
+
+retrieval:
+  method: hybrid

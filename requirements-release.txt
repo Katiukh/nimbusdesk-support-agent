@@ -1,0 +1,17 @@
+# Direct dependencies pinned; CPU torch installed separately in Dockerfile.
+fastapi==0.115.12
+uvicorn==0.34.3
+httpx==0.28.1
+pydantic==2.11.7
+psycopg[binary]==3.3.10
+pgvector==0.4.1
+python-dotenv==1.2.4
+PyYAML==6.0.2
+rank-bm25==0.2.2
+numpy==2.2.6
+sentence-transformers==4.1.0
+transformers==4.52.4
+opentelemetry-api==1.42.1
+opentelemetry-sdk==1.42.1
+opentelemetry-exporter-otlp-proto-http==1.42.1
+prometheus-client==0.25.0

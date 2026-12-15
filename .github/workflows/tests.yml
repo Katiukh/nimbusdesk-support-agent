@@ -1,0 +1,20 @@
+name: Contracts (no paid LLM)
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  unit:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install httpx==0.28.1 pydantic==2.11.7 opentelemetry-api==1.42.1 opentelemetry-sdk==1.42.1 prometheus-client==0.25.0
+      - run: python -m compileall app tools tests
+      - run: python -m unittest discover -s tests -p test_eval_helpers.py -v
+      - run: python -m unittest discover -s tests -p test_report_agreement.py -v
+  integration:
+    if: github.event_name == 'workflow_dispatch'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: make test
